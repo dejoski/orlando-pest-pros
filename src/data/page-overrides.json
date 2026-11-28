@@ -4194,5 +4194,64 @@
    }
   ],
   "processIntro": "The visit here runs on the pool deck's clock: tip the small water, lay the coat before dusk, and return when the watering and the turnover refill it."
+ },
+ "championsgate/termite-control": {
+  "heroLocal": "The first sign in ChampionsGate is usually found by someone else: a scatter of clear wings on a lanai sill, left behind by a warm spring rain, a thin soil tunnel climbing the stucco behind the pool equipment pad, a baseboard that sounds hollow when the housekeeper taps it while the villa stands empty between guests. Termites here work quietly, and the houses that hide them best are the ones that turn over fastest.",
+  "heroService": "Termite work in ChampionsGate follows the water and the calendar. The courses water every night, the ponds keep the ground wet through the dry months, and the pool villas add their own leaks \u2014 a spa line, an outdoor-kitchen tap, a pump-room drain \u2014 so the colony is usually already close to the slab. Then come the swarms: Eastern subterraneans after the warm spring rains, Formosans on the humid nights of May and June. We walk the slab edge, open the tubes, probe the frames, and tell you plainly what is moving and what will hold it.",
+  "whyHeading": "Why ChampionsGate's wet fairways and fast turnovers feed termites",
+  "whyLead": "Two things keep the pressure on all year here, and neither one rests. First, the water. The two courses water after dark, the ponds and the wet ground beside the fairways hold moisture through the dry months, and every villa lawn runs on the same schedule, so an Eastern subterranean colony never has far to travel before it reaches a slab. Second, the calendar. Villas and condos turn guests over every few days, resales move fast, and an inspection that turns up old damage or a live tube becomes the letter the buyer's lender waits on before a closing can move. Add stucco slabs from the resort build-out and condo rows that share a wall down the line, and a single treatment cannot hold the line. What holds the line is a ring of bait stations or a liquid line around the footing, walked again after the spring swarmers have flown.",
+  "whyLocal": "What drives termites changes from one building to the next. Take the big pool villas that line ChampionsGate Boulevard, out toward Old Lake Wilson Road: the pool water decides it \u2014 the spa line, the outdoor-kitchen tap, the pump-room drain, the downspout draining by the slab \u2014 and the fairway behind the lanai, where the rough stays wet and the irrigation runs nightly. In the condo rows off Masters Boulevard and up Ronald Reagan Parkway, the shared wall decides it: subterraneans travel the pipe chases and wall gaps between units, and one untreated condo feeds the whole row, while the courtyard planters and trash rooms give them cover. Along the course edge and the clubhouse terrace, it is the moisture: an irrigation head aimed at the footing, deep shade across the back of the house, mulch banked against the stucco, the AC drain line dripping at the same corner. In the resort buildings, it is the height: long rooflines and deep soffits, with open truss work where a Formosan colony can settle overhead and never touch soil at all. The treatment is shaped to the building in front of us, never to a route sheet.",
+  "localSection": {
+   "heading": "Termite work that fits the resort's rhythm",
+   "body": [
+    "On the villa side, the visit lands in the empty hours between one family leaving and the next arriving. The housekeeper lets us in while the rooms are still open, and we move through the places termites actually show: the slider tracks, the baseboards along the lanai wall, the door frames in the ground-floor bedrooms, the plumbing wall behind the outdoor kitchen, the pump room where the spa line runs. Every tube we open, every wing pile, every pellet scatter gets a phone photo, and the termite letter goes out in plain words, written for the agent and buyer to read together. Stations sit level with the grass, out of sight from the street, and any hole we drill in the lanai slab is sealed before we leave. We leave the drive clear and the lawn as we found it, and the next family walks into a house that shows no sign we were there.",
+    "The condo and resort side runs on a slower clock. A call from a ground-floor unit often opens with a swarm at the slider after a warm rain, or a soft spot in a baseboard found during a turnover clean. We check the shared wall first, then the courtyard side where the planters sit against the stucco, then the trash-room wall and the ground-floor plumbing chase \u2014 and when one unit shows live tubes, we ask the neighbor whether we can look next door as well. The note stays on the kitchen counter, written plain: what we found, what we treated, and what to watch for before the next swarm season, so the next visit starts from a list, not a guess."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Eastern Subterranean Termites",
+    "blurb": "The default colony around ChampionsGate, nesting in the wet ground along the fairways and running soil tunnels up the stucco to reach the framing. They ask for little beyond damp earth and mulch banked against the wall. We split a tunnel open and watch whether workers rebuild it, sound the baseboards room by room, and point out the bibs and the grading that keep the footing wet."
+   },
+   {
+    "name": "Formosan Termites",
+    "blurb": "Formosans build the biggest colonies in Florida, and one can settle in a hollow wall or a soffit wherever the AC drain keeps the wood damp \u2014 no soil contact needed. We meter the laundry walls, the flat-roof joints, and the soffits over the lanai, looking for the carton nests that betray an overhead colony."
+   },
+   {
+    "name": "Drywood Termites",
+    "blurb": "Drywoods never touch the soil. They live inside the wood itself \u2014 the fascia on a sun-baked elevation, the trim around a slider, the cabinets in a pool bath, the trusses over the lanai. The giveaway is a neat little heap of ridged pellets under a pinhole in the paint. We tap the suspect boards, brush the old frass clear, and treat the gallery itself only after fresh pellets show the colony is still alive."
+   },
+   {
+    "name": "Dampwood Termites",
+    "blurb": "Dampwoods only move in where wood has stayed wet \u2014 the rotted end of an eave, a fence board leaning on stucco, a shower valve seeping into a wall for months. Small colonies, so we treat what is live and then point at the real job: stop the water, let the wood dry, and the colony has nowhere to live."
+   },
+   {
+    "name": "Carpenter Ants",
+    "blurb": "Every May, a share of the swarmer calls turn out to be carpenter ants, not termites at all. Ants carry a narrow waist and antennae that bend; termites carry neither. We follow the trail to the fine sawdust they push out of a damp window sill or a lanai post, then bait the colony instead of selling a termite job nobody needs."
+   },
+   {
+    "name": "Powderpost Beetles",
+    "blurb": "Powderposts get blamed for drywood damage more than any other insect here. They leave a fine powdery frass beneath the floorboards and along the trim, with tiny round exit holes where the adults left. We probe first and confirm the insect before any treatment, because the fix runs the other way: the bad boards come out, while the boards that stay get a protective treatment instead of a blind spray."
+   }
+  ],
+  "process": [
+   {
+    "step": "Start at the fairway edge and the slab",
+    "detail": "We start outside, where the water lives: the wall that faces the fairway, the pond bank beyond it, the mulch banked against the stucco, the irrigation head aimed at the footing, the AC drain dripping at the same corner, the spa line and the pump room. Then inside, sounding the baseboards, probing the door frames, and opening the bath trap and the laundry closet, moisture meter in hand."
+   },
+   {
+    "step": "Photos first, then the plain options",
+    "detail": "Every tube, wing pile, and scatter of pellets gets a phone photo, and so do the clean runs. Then the options in plain words: a ring of bait stations, a liquid line, or a spot treatment for the wood alone, each priced for your slab and your roof, with the upkeep it needs spelled out \u2014 and the termite letter written so the whole closing table reads one page."
+   },
+   {
+    "step": "Treat the colony, leave the resort looking untouched",
+    "detail": "Stations go in level with the grass, low enough for the mower to roll straight over them, or we open a narrow trench beside the footing wherever the grade allows, and any holes we drill through the lanai slab get sealed before we leave. The pet bowls move first, the irrigation heads get noted, and the mulch goes back where we found it."
+   },
+   {
+    "step": "Back after the swarm and the summer storms",
+    "detail": "The pressure here never lets up, so we return after the spring swarmers have flown, with the summer storms behind us. We open the stations, walk the footing again, and watch for fresh wings once the next warm rain has passed. If the beds moved or the grade shifted, the plan shifts with them."
+   }
+  ],
+  "processIntro": "Termite work in ChampionsGate follows the water: start at the fairway edge and the slab, photograph what is moving, take the treatment to the colony itself, leave no mark on the resort, and come back once the spring swarmers have flown."
  }
 }
