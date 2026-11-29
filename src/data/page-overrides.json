@@ -4253,5 +4253,64 @@
    }
   ],
   "processIntro": "Termite work in ChampionsGate follows the water: start at the fairway edge and the slab, photograph what is moving, take the treatment to the colony itself, leave no mark on the resort, and come back once the spring swarmers have flown."
+ },
+ "championsgate/rodent-control": {
+  "heroLocal": "Most ChampionsGate rodent calls start in a house that has been empty all week: droppings along the pool-pump wall of a dark villa, a scrabble in the attic the night the owners fly in, shredded screen insulation balled in the corner of a lanai. Rats here don't wait for a house to fall apart. They move into the quiet ones \u2014 the vacation homes standing empty between bookings \u2014 and by the time a guest reports it, the attic has been theirs for a month.",
+  "heroService": "Rodent work in ChampionsGate is a game of edges. The golf rough and the pond banks feed them, the screen enclosures and open garage doors let them in, and the turnover calendar decides when anyone notices. Roof rats travel the palm crowns and the fence lines onto the rooflines; Norway rats work the low ground around the retention ponds; mice thread the rental kitchens one crack at a time. We work from what they leave behind \u2014 pellets, grease smears, chewed line-set foam \u2014 then set traps on their routes and close the holes they use.",
+  "whyHeading": "Why empty villas and golf-course edges keep rats fed in ChampionsGate",
+  "whyLead": "Two things feed rodents here all year. The first is the rough. Two championship courses wind through the community, and their unmowed edges, pond banks, and ornamental grasses are rat habitat by design \u2014 cotton rats and Norway rats live in it year-round, a fence line away from the nearest lanai. The second is the quiet. A vacation villa can stand empty for ten days between bookings, and an empty house is a safe house: no footsteps, no dog, no lights, just a warm attic, a water heater closet, and whatever the last guests left in the pantry. Add the dumpsters behind the shops at The Gate, the Omni's service corridors, and garage doors that guests leave cracked for the pool cleaner, and the pressure never really drops \u2014 it just waits for the house to go dark.",
+  "whyLocal": "Each side of the community grows its own rat problem. Along the fairways \u2014 the homes backing onto the National and International courses \u2014 it is the rough: cotton rats push out of the tall grass after the mowers pass, Norway rats burrow along the pond banks, and roof rats use the cart-path palms to reach the eaves. The rental rows run on a different driver \u2014 the empty weeks between guests: cleaners in and out, garage doors standing open half the day, and nobody setting foot in the attic for a month at a time, so mice in the kitchen drawers and roof rats overhead get discovered by the next arrival, not the last one. Around The Gate and the Omni edge, it is the food: dumpster pads, delivery doors, and service corridors give rats a nightly route, and the condos above the shops share walls with all of it. And in the conservation-edge streets, where the back fence meets wetland, it is the water line \u2014 high grass, standing water after storms, and sheds that sit dark at the lot line. The fix is shaped to the street, not copied from the last job.",
+  "localSection": {
+   "heading": "Trapping a house that has to look untouched by Friday",
+   "body": [
+    "Most rodent calls here land mid-turnover: the cleaner finds droppings on Tuesday, the next family checks in Friday, and the management company wants the attic quiet without a single trap in a guest photo. So the work hides. Snap traps ride the attic runs along the truss lines, bait stations sit behind the pool equipment where the landscaping covers them, and entry points get sealed in the same visit \u2014 the gap at the garage-door corner, the chewed soffit screen, the AC line-set opening caulked long ago and since cracked open. Everything we find gets photographed for the owner's report: the run, the droppings, the hole, the seal. The guests see a clean villa. The owner sees the whole story.",
+    "For the homes people actually live in \u2014 the year-round streets away from the rental rows \u2014 the call sounds different: scratching over the master bedroom at two in the morning, a dog staring at the pantry door, pellets in the garage after the door stood open during a Saturday move. We start where the noise is, confirm the species from the droppings before a single trap is set, and walk the outside the way a rat would \u2014 fence line, palm crown, roof edge, pond bank. When the attic clears, we show you the seals and the photos, and tell you plainly which tree limb and which door sweep are doing the inviting, so the next quiet week doesn't start the whole thing over."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Roof Rats in the Villa Attics",
+    "blurb": "The climbers. Roof rats reach the eaves along palm crowns, fence tops, and the power drops, then live in the attic insulation of whichever house stands quietest. Their pellets are pointed at both ends and collect along the truss runs. We trap the runs themselves, trim the invitation back where we can, and seal the eave gaps they commute through."
+   },
+   {
+    "name": "Norway Rats at the Pond Banks",
+    "blurb": "The diggers. Norway rats honeycomb the pond banks and the soft low rough with burrows, then work the ground floor \u2014 garages, pump pads, lanai corners. Look for a burrow mouth the width of a fist and a greasy smear where they squeeze past the same post every night. We set on the burrow line and harden the ground-floor gaps."
+   },
+   {
+    "name": "House Mice in the Rental Kitchens",
+    "blurb": "The quiet tenants. A mouse needs almost nothing \u2014 a crack under a door, the hole where the dishwasher line comes through the cabinet \u2014 and a rental kitchen offers dozens. They leave rice-sized droppings in drawers and nest in the insulation behind the fridge. In a house that turns over weekly, we find them the way the cleaner does \u2014 and we seal the kitchen end to end."
+   },
+   {
+    "name": "Cotton Rats along the Fairway Edge",
+    "blurb": "The field rats. Cotton rats live in the unmowed rough and the pond-edge grass, and mostly they stay there \u2014 until mowing, flooding, or a cold snap pushes them toward the first shed, woodpile, or lanai screen on the lot line. Their runs show as clipped-grass trails through the rough. We trap the lot line and tell you which stretch of edge is feeding them."
+   },
+   {
+    "name": "Gray Squirrels in the Soffits",
+    "blurb": "The daytime noise. Squirrels chew in through soffit returns and roof vents, usually over a bedroom, and they are loudest at sunrise when the rats have gone quiet. They are not rats and the law treats them differently, so the job is a one-way door and a sealed entry once the attic is empty \u2014 never a trap left for a guest to find."
+   },
+   {
+    "name": "Bats under the Barrel Tile",
+    "blurb": "The protected tenants. Small bat colonies tuck into the gaps under barrel tile and behind gable vents on the taller villas, leaving a scatter of dry pellets on the lanai below. Bats are protected in Florida and maternity season sets the calendar, so removal means an exclusion fitted outside the season and a roost sealed only once it stands empty. We time it to the law, not the booking sheet."
+   }
+  ],
+  "process": [
+   {
+    "step": "Read the house before touching it",
+    "detail": "We start with the signs, not the traps: droppings measured and aged, rub marks on the pipes, gnawed foam at the line-set, the smell in the attic hatch. Species first, because a roof-rat attic and a mouse kitchen are different jobs wearing the same name. The outside walk comes next \u2014 rough edge, pond bank, fence line, roofline."
+   },
+   {
+    "step": "Set on their routes",
+    "detail": "Sets go on the routes the animals already use nightly: along the truss lines, beside the burrow mouths, behind the pool equipment, inside the kitchen voids. Nothing sits in a guest's sightline and nothing is left where a child or a dog can reach it. We check on the turnover's schedule, not ours, and every set is logged for the owner's report."
+   },
+   {
+    "step": "Seal the way in",
+    "detail": "Trapping without sealing is a subscription, not a fix. We close the eave gaps with metal flashing, screen the soffit vents, fit the garage-door corners, and seal the pipe and line-set openings with material a rat can't chew through. What we seal gets photographed, so the owner can see the before and after from three states away."
+   },
+   {
+    "step": "Hand it back quiet",
+    "detail": "The last visit clears the attic, removes every set, and walks the seals once more. For rental homes, the report goes to the management company with photos and the dates the house stood clear. For resident homes, we leave the short list: the limb to trim, the door sweep to replace, the week to listen. Quiet is the deliverable."
+   }
+  ],
+  "processIntro": "Rodent work in ChampionsGate runs in one order: read the signs, set traps on the routes they already travel, seal the way in, and hand the house back quiet before the next arrival."
  }
 }
