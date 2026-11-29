@@ -4317,5 +4317,64 @@
    }
   ],
   "processIntro": "Rodent work in ChampionsGate runs in one order: read the signs, set traps on the routes they already travel, seal the way in, and hand the house back quiet before the next arrival."
+ },
+ "championsgate/bed-bug-treatment": {
+  "heroLocal": "In ChampionsGate the first sign is rarely a live bug. It is a cleaner stripping a themed bunk room at ten in the morning and finding black pepper dots along the mattress piping, a guest messaging the management company about welts after the second night, a housekeeper at the Omni flagging a headboard before the room turns. Bed bugs here ride the luggage economy \u2014 in on a suitcase from the parks corridor, out in another one a week later \u2014 and the houses that spread them fastest are the big villas where twenty people sleep under one roof.",
+  "heroService": "Bed bug jobs in ChampionsGate live and die by the turnover clock. A villa checks out at ten and checks in at four, and everything \u2014 inspection, treatment, drying, remaking the beds \u2014 has to fit inside that window or wait for the next gap in the booking calendar. The bugs hide where the guests actually sleep: bunk frames, sleeper sofas in the game room, the headboards screwed flat to the wall in every master suite. We inspect bed by bed, treat the seams and the frames the bugs live in, and leave a house the next family can walk into without ever knowing we were there.",
+  "whyHeading": "Why nine-bedroom villas and four-hour windows keep bed bugs moving in ChampionsGate",
+  "whyLead": "Two features of this community keep bed bugs in business. The first is scale. A ChampionsGate villa is not a house with a spare room; it is a small hotel \u2014 five to nine bedrooms, bunk rooms built for eight kids, a game room that sleeps four more on pull-outs. One infested suitcase opened on one bed can seed a dozen sleeping spots, and the bugs walk the baseboards to the next room long before anyone connects the welts. The second is the window. Turnovers here run on a four-hour clock, and a cleaner changing sheets is looking at the mattress for seconds, not minutes. A light infestation survives clean after clean simply because nobody's job in that window is to hunt along the seams \u2014 until a guest's review makes it everybody's job at once.",
+  "whyLocal": "The pressure lands differently on each kind of roof. In the big rental villas off the Boulevard, it is arithmetic: more beds, more luggage, more arrivals per month than any street of family homes, and an owner three states away who learns about the bugs from a one-star review. At the Omni and the resort condos, it is the luggage itself \u2014 bags that sat in a park-corridor hotel the night before, housekeeping carts rolling room to room, laundry moving in shared bags down shared corridors. In the condos over The Gate, it is the wall: a bug in one unit is a short walk through the pipe chases to the next, and short-stay neighbors rarely stay long enough to report a pattern. And in the homes where families live all year, well clear of the rental streets, it is the quiet guest room \u2014 the suite over the garage that hosts visiting family at the holidays, made up fresh each time, and never inspected between visits because nobody sleeps there in between.",
+  "localSection": {
+   "heading": "Killing the bugs inside a four-hour turnover",
+   "body": [
+    "The call usually comes from the management company, and it comes with a deadline: guests out at ten, guests in at four, and a cleaner who found the dots at ten-fifteen. So the visit is choreographed. We start in the room that flagged \u2014 bunk frame joints, mattress piping, the headboard's wall edge \u2014 then walk every other sleeping surface in the house, because treating one room in a nine-bedroom villa is how you get the same call next month. Treatment goes into the piping, the bunk-frame joints, the gap behind every headboard, and the baseboard run that links one bed to the next. The bedding the cleaner stripped is bagged before it travels. By three o'clock the beds are remade, the rooms smell like nothing, and the only record of the visit is the photo report in the owner's inbox.",
+    "For the resort condos and the family homes, the clock is kinder and the job is the same shape at a slower speed. We map the sleeping spots first \u2014 including the living-room pull-out everyone forgets counts as a bed. We treat the live rooms, set monitors where the bugs would have to walk to feed, and then return when the calendar says the eggs will have hatched \u2014 because a treatment that misses the hatch is a treatment that fails in three weeks. The note we leave says plainly which rooms were hit, which were clean, and what to check after the next set of guests \u2014 so the pattern, if there is one, shows itself early."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Bed Bugs in the Bunk Rooms",
+    "blurb": "The heart of the ChampionsGate problem. Themed bunk rooms sleep six to ten kids a night, and the bugs settle into the frame joints, the ladder screw holes, and the piping of whichever mattress a guest's suitcase leaned against. We take the frames apart joint by joint rather than spraying the room and hoping."
+   },
+   {
+    "name": "The Dots the Cleaner Finds at Turnover",
+    "blurb": "What shows up first usually isn't an insect at all: the black felt-tip dots of droppings along a seam, a rust-colored smear on a sheet, shed skins in the headboard gap. Cleaners find them because cleaners touch every bed. We teach the turnover crews on the villas we service what to photograph and what to leave alone, because a disturbed room is a scattered infestation."
+   },
+   {
+    "name": "Sleeper Sofas in the Game Room",
+    "blurb": "The forgotten bed. The game-room pull-out sleeps the overflow every night of a full house, then folds the bugs away into the mechanism each morning. The fold joints and the thin mattress seams are prime harborage, and it is the surface most quick inspections skip. On our walk it counts as a bedroom, because the bugs already treat it as one."
+   },
+   {
+    "name": "The Spare Suite Nobody Sleeps In",
+    "blurb": "In the year-round homes it is the guest suite over the garage or the fourth bedroom down the hall: made up, quiet, and used six nights a year. Bugs brought in by one visiting family can wait out the empty months between visits, feeding rarely and breeding slowly. The suite that sits empty between visits gets the full inspection anyway, because that is where a household infestation hides its reserves."
+   },
+   {
+    "name": "German Roaches in the Turnover Kitchen",
+    "blurb": "The usual false alarm \u2014 and sometimes a second real one. Guests report 'bugs' and the photos show roach nymphs around the villa coffee maker, not bed bugs at all. The fix is a different job entirely, run in the kitchen voids and appliance motors. We confirm which insect is actually present before anyone pays for the wrong treatment."
+   },
+   {
+    "name": "Carpet Beetle Larvae along the Baseboards",
+    "blurb": "The other false alarm. Carpet beetle larvae graze on lint and hair along baseboards and under beds, and their shed skins get photographed and sent to owners as bed bug evidence weekly. They do not bite; the welts that send guests looking usually have another cause. Identifying them correctly ends the panic and skips a treatment the house never needed."
+   }
+  ],
+  "process": [
+   {
+    "step": "Walk every sleeping surface first",
+    "detail": "Beds, bunks, pull-outs, the crib in the closet \u2014 if a guest can sleep on it, it gets inspected, seam by seam, with the headboards checked at the wall edge. We photograph what we find and what we don't, because in a rental the clean rooms documented today are what protect the owner when a claim arrives next month."
+   },
+   {
+    "step": "A prep list the cleaner can run",
+    "detail": "Before treatment we hand the turnover crew a short written list: which bedding gets bagged and hot-washed, which rooms stay closed, what comes off the floors. It is written for a four-hour window and a crew that has six other houses that day \u2014 no twenty-step rituals nobody will finish, just the moves that change the outcome."
+   },
+   {
+    "step": "Heat and detail, seam by seam",
+    "detail": "Treatment goes where the bugs actually live: inside the piping, behind the headboards, deep in the bunk-frame joints, and along the baseboards that connect one sleeping spot to the next. Depending on the house and the calendar we work with targeted heat, residual detail work, or both \u2014 chosen for the booking sheet as much as the biology, and always finished early enough for the rooms to be remade before check-in."
+   },
+   {
+    "step": "Recheck before the next booking wave",
+    "detail": "Bed bug eggs outlast a single visit, so the recheck is scheduled against the hatch, roughly two weeks out, and fitted into the next turnover gap. Monitors sit where the bugs must walk to feed. If the recheck is clean, the house goes back on the regular inspection rhythm; if it isn't, the next treatment is already on the calendar."
+   }
+  ],
+  "processIntro": "Bed bug work in ChampionsGate is half entomology, half scheduling: map every sleeping surface in the house, treat inside the turnover window, and come back on the eggs' calendar."
  }
 }
