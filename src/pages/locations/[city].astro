@@ -11,12 +11,22 @@ import { SITE_URL, CONTACT_LABEL, telLink } from "../../config";
 import { faqSchema, breadcrumbSchema, localBusinessSchema, jsonLd } from "../../lib/schema";
 import citiesData from "../../data/cities.json";
 import servicesData from "../../data/services.json";
+import pageOverrides from "../../data/page-overrides.json";
 
 export async function getStaticPaths() {
   return citiesData.cities.map((c) => ({ params: { city: c.slug }, props: { c } }));
 }
 
 const { c } = Astro.props;
+// Hand-written hub overrides (de-templating): when a city slug has an entry
+// under the "hub" key in data/page-overrides.json, its fields replace the
+// matching cities.json values below. Cities without an entry render exactly
+// as before.
+const hubOv: any = (pageOverrides as Record<string, any>)["hub"]?.[c.slug] ?? null;
+const title = hubOv?.title ?? c.title;
+const metaDescription = hubOv?.metaDescription ?? c.metaDescription;
+const h1 = hubOv?.h1 ?? c.h1;
+const intro = hubOv?.intro ?? c.intro;
 const canonical = `${SITE_URL}/locations/${c.slug}/`;
 const crumbs = [
   { name: "Home", url: "/" },
@@ -36,7 +46,7 @@ const sectionEyebrows = ["Why it matters here", "Good to know", "Pest prevention
 
 
 ---
-<BaseLayout title={c.title} description={c.metaDescription} canonical={canonical} schemaHtml={schemaHtml} preloadImage="/images/hero.jpg">
+<BaseLayout title={title} description={metaDescription} canonical={canonical} schemaHtml={schemaHtml} preloadImage="/images/hero.jpg">
   <section class="relative overflow-hidden bg-pine-950">
     <img src="/images/hero.jpg" alt={`Illustration of homes in ${c.name}, Florida`} width="2048" height="1152" fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover" />
     <div aria-hidden="true" class="absolute inset-0 bg-pine-950/75"></div>
@@ -49,9 +59,9 @@ const sectionEyebrows = ["Why it matters here", "Good to know", "Pest prevention
           <span class="h-px w-10 bg-gold-400" aria-hidden="true"></span>
           <span>Serving {c.name}, Florida{c.county ? ` · ${c.county}` : ""}</span>
         </p>
-        <h1 class="mt-5 font-display text-4xl leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl">{c.h1}</h1>
+        <h1 class="mt-5 font-display text-4xl leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl">{h1}</h1>
         <div class="mt-6 space-y-4">
-          {c.intro.map((p) => <p class="text-lg leading-relaxed text-white/80">{p}</p>)}
+          {intro.map((p) => <p class="text-lg leading-relaxed text-white/80">{p}</p>)}
         </div>
         <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
           <a href={telLink} class="btn-gold inline-flex min-h-[48px] items-center justify-center gap-2 px-7 py-3.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-pine-950 motion-reduce:transition-none">
