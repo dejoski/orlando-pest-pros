@@ -4376,5 +4376,64 @@
    }
   ],
   "processIntro": "Bed bug work in ChampionsGate is half entomology, half scheduling: map every sleeping surface in the house, treat inside the turnover window, and come back on the eggs' calendar."
+ },
+ "championsgate/wildlife-removal": {
+  "heroLocal": "Most wildlife calls in ChampionsGate start with damage nobody watched happen: a soffit pried open over the garage of a villa that has stood empty for two weeks, a pool deck undermined by armadillo digging in a single night, a back lawn along the fairway rolled up like a carpet by hogs. The community sits in the middle of old ranch and grove land, threaded with ponds and conservation strips, and the animals never left \u2014 they just learned the booking calendar. A dark house with a warm attic and no dog in the yard is, to a raccoon, a listing of its own.",
+  "heroService": "Wildlife work in ChampionsGate is removal plus carpentry plus diplomacy. The animal has to come out \u2014 humanely, and on Florida's rules for protected species and nursing young \u2014 the hole it used has to close with something stronger than the animal, and in a rental villa all of it has to happen without a trap, a ladder, or a work truck appearing in a guest's holiday photos. We work out the species from tracks and damage, open it a one-way way out, seal the entry in metal and mesh, and photograph every step for the owner who may be watching from another country.",
+  "whyHeading": "Why the ponds, the rough, and the empty weeks keep wildlife at the door in ChampionsGate",
+  "whyLead": "ChampionsGate was carved out of working land, and the layout keeps the wild close. The two golf courses hold a chain of ponds and unmowed rough through the middle of the community; conservation strips run behind whole streets; and the drainage swales connect all of it into a road system for anything on four legs. That is the supply side. The demand side is the housing itself: hundreds of villas standing empty between bookings, with undisturbed attics, open pool cages, and dumpsters and pet food at The Gate end of the community. An armadillo does not care that the lawn belongs to a nine-bedroom rental \u2014 it cares that the irrigation keeps the soil soft and full of grubs, which, in ChampionsGate, is every lawn, every night of the year.",
+  "whyLocal": "The animal changes with the address. Behind the fairways, it is the diggers and the rooters: armadillos working the soft fringe between rough and lawn, hogs shouldering under the back fence where the conservation strip runs close, snakes sliding from the bank grass straight into the pool cages. In the rental rows, it is the attic tenants \u2014 raccoons and opossums that pick the quietest house on the street, enter through a soffit or a roof return, and raise a litter in the insulation while the booking calendar sits empty. Down by The Gate and the Omni's service side, the draw is the dumpster economy: raccoons running the service alleys at night, opossums under the loading steps, birds nesting in the sign cabinets and vent stacks. And in the family streets, it is the garage left open on a Saturday, the bird feeder over the lanai, the pet door nobody locks \u2014 small invitations, answered by whatever lives in the swale behind the fence.",
+  "localSection": {
+   "heading": "Out before check-in, sealed before the next empty week",
+   "body": [
+    "A wildlife call on a rental villa carries the usual deadline \u2014 animal gone, hole closed, house spotless by check-in, and nothing in the yard that photographs badly. So the sequence is tight. First comes the detective work: handprint-shaped tracks in the pool-deck dust, the three-inch dig cones in the lawn, the latrine in the attic corner that tells us raccoons, plural, and how long they have been there. The way out is a one-way flap mounted on the hole they already use, checked daily, with the attic inspected for young before anything closes. Once the house stands empty of animals, the entry gets its permanent fix \u2014 galvanized mesh, metal flashing, a soffit rebuilt to match \u2014 and the contaminated insulation in the den corner is bagged out and replaced, because the smell of a raccoon latrine outlives the raccoons.",
+    "For the yard animals, the work sits outside the house entirely. Armadillos are trapped along their own fence-line runs and relocated under the state rules; the digging gets filled and the deck edge armored with buried mesh where they keep testing it. Hog work is a fence conversation \u2014 finding the shoulder-height gap in the back line and closing it properly, because a hog that roots a ChampionsGate lawn twice will root it all winter. And around the ponds we mostly advise and exclude: snakes belong to the banks, and the job is screening the pool cage's door gaps and clearing the harborage at the water's edge so the bank stays more attractive than the lanai."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Raccoons in the Empty Villa Attics",
+    "blurb": "The headline act. A raccoon needs one loose soffit panel and one quiet week; a villa between bookings offers both. They den over the bedrooms, tear insulation into nests, and leave a latrine corner that soaks the drywall below. Removal is a one-way door, a check for kits, and a rebuilt entry \u2014 in that order, every time."
+   },
+   {
+    "name": "Armadillos under the Pool Decks",
+    "blurb": "The night shift. Armadillos dig for grubs in irrigated soil, and a ChampionsGate lawn is watered whether anyone is home or not. They undermine pool decks and AC pads, cone the flower beds, and follow the same fence-line route nightly \u2014 which is exactly where the cage trap sits. We fill the digs and armor the deck edge where they test it."
+   },
+   {
+    "name": "Opossums in the Garage and the Rafters",
+    "blurb": "The opportunists. An opossum walks through a garage door left up at dusk, beds in the pool-equipment corner, and plays dead when the cleaner finds it in the morning. They also den in attic insulation and under the low resort decks near The Gate. Eviction is simple once the entry habit is broken: no open door, no den, no repeat call."
+   },
+   {
+    "name": "Snakes along the Pond Banks",
+    "blurb": "The neighbors nobody books. Banded watersnakes hunt the pond edges and cottonmouths hold the swale mouths, and both wander into pool cages through door gaps after frogs. Most calls end in an identification, a photo, and a sigh of relief \u2014 but the rule is hands off until we name the species, and the fix is cage screening and bank-edge harborage, not a war on the pond."
+   },
+   {
+    "name": "Feral Hogs at the Conservation Edge",
+    "blurb": "The heavy machinery. A sounder of hogs can root a fairway-edge lawn to bare dirt in one night, shouldering under fences where the conservation strip runs close behind the houses. Trapping hogs is a specialist, permitted job; our part is the fence \u2014 finding the gap, closing it at hog strength, and telling you honestly when a trapper needs to be called in."
+   },
+   {
+    "name": "Birds in the Bathroom Vents",
+    "blurb": "The small print. Starlings and grackles nest in the exhaust vents of villa bathrooms and laundry rooms, stuffing them with grass until the fan rattles and the lint backs up \u2014 a smell and a fire risk in a house full of guests. We clear the nest once the young have fledged, then cap the vent with a cage the next bird cannot beat."
+   }
+  ],
+  "process": [
+   {
+    "step": "Name the animal from what it left behind",
+    "detail": "Tracks, dig shape, droppings, the size and style of the hole \u2014 the sign names the animal long before we lay eyes on it, and the species decides everything that follows: the door size, the trap, the season, the law. We photograph the sign for the owner and name the species straight out, before a single trap leaves the truck bed."
+   },
+   {
+    "step": "A one-way out, checked for young",
+    "detail": "For attic animals we fit a one-way exit flap over the hole they already use \u2014 they leave at dusk and cannot get back in. Before anything is sealed we check for litters, because a mother shut out from kits in the insulation is a bigger problem than the one you called about. Yard animals are cage-trapped on their own runs and relocated under Florida's rules."
+   },
+   {
+    "step": "Close it with hardware, not hope",
+    "detail": "Foam and caulk are raccoon chewing gum. Entries close with galvanized mesh, sheet metal, and rebuilt soffit or vent covers screwed into framing \u2014 matched to the house so the repair disappears from the street. We also walk the rest of the roofline while the ladder is up, because the second weak panel is always there."
+   },
+   {
+    "step": "Leave the villa guest-ready",
+    "detail": "The last pass is the one the guests never see: contaminated insulation out, the den corner sanitized, digs filled, the yard raked back to lawn. The owner's report carries the photos \u2014 entry, exit, seal, and the finished roofline \u2014 and the short list of what to watch: the feeder, the pet door, the garage habit. The animal had a system; now the house has one too."
+   }
+  ],
+  "processIntro": "Wildlife work in ChampionsGate is detective work with a deadline: read the sign, name the animal, let it out one way, and close the hole for good before the house goes dark again."
  }
 }
