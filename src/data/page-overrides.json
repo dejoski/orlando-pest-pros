@@ -4435,5 +4435,64 @@
    }
   ],
   "processIntro": "Wildlife work in ChampionsGate is detective work with a deadline: read the sign, name the animal, let it out one way, and close the hole for good before the house goes dark again."
+ },
+ "intercession-city/general-pest-control": {
+  "heroLocal": "Intercession City is a small place with big parcels and long memories \u2014 a 1924 boom town laid out as Interocean City on 5,000 acres of prairie, renamed for the prayer school that took the old hotel over in the thirties, and still standing on the same grid of streets off US 17/92 between Kissimmee and Haines City. The houses here are older, the lots are brushy, and most properties run on a well and a septic tank with a shed and a pump house out back. That is the pest story in one sentence: palmetto bugs in the pump house, ghost ants at the well head, fire ants on the septic lid, and roof rats working the fence line the freight trains roll past every night.",
+  "heroService": "General pest control in Intercession City starts at the outbuildings, not the front door. We walk the shed, the pump house, and the garage before we ever open a kitchen cabinet, because that is where the pressure lives \u2014 damp wood, ditch water that never quite drains, mulch piled against piers that sit in the dirt. The treatment band runs low and out of sight around the slab and the well pad, gel bait goes down on the trails the ants already use, and dust puffs into the hollow wall spaces and the gaps around the meter box. The house itself gets treated only where it shows sign. A visit here is half inspection, half housekeeping: find the gap, close it, and leave the place drier than we found it.",
+  "whyHeading": "Why a wide place on the 17/92 corridor stays busy with pests all year",
+  "whyLead": "Intercession City keeps us busy for three reasons, and none of them rests in winter. First, the water: the drainage ditches along the highway and the low prairie ground hold water after every storm, and the well pads and septic lids stay damp through the dry months, which keeps palmetto bugs and mosquitoes working all year. Second, the building stock: older houses on piers and block additions, sheds and pump houses that were never sealed like the house, and lattice skirting that sits off the dirt \u2014 every one of them an open door. Third, the corridor itself: the freight line and the brush along US 17/92 run like a highway for roof rats and armadillos, and the citrus and scrub behind the parcels feed them all year.",
+  "whyLocal": "Every parcel here presses differently. Along the rail corridor and the highway frontage, it is the runners: roof rats on the fence tops and the power drops, armadillos rooting the ditch banks and the front lawns, raccoons working the trash cans of the houses that back onto the brush. On the big brushy parcels off Tallahassee Boulevard and Old Tampa Highway, it is the outbuildings \u2014 palmetto bugs stacked in the pump house, ghost ants trailing from the well head to the kitchen sink, fire ants mounding around the septic lid where the kids and the dogs run. And in the older homes near the town core, on the 1924 grid streets where the hotel once stood, it is the house itself: piers sitting in dirt, wood additions touching soil, seals that have not held since the seventies, and German roaches in the warm kitchen behind the stove.",
+  "localSection": {
+   "heading": "The shed and the pump house get treated like rooms of the house",
+   "body": [
+    "A call here usually starts in the kitchen \u2014 a palmetto bug on the counter at midnight, a ghost-ant trail across the sink \u2014 but the work starts out back. The pump house holds the damp the big roaches love, and the shed holds the woodpile and the cardboard the mice and the spiders love, so both get the same treatment the house gets: the band around the slab, dust in the voids, the gaps sealed, the mulch raked back from the walls. The well head gets baited where the ghost ants run, not sprayed where they feed, because hitting the trail with spray only breaks the colony apart and sends half of it indoors. The septic lid gets the fire-ant treatment around its ring, and the mounds get baited while the workers are still foraging, so the queen goes with the workers and the mound stays down.",
+    "Then the house itself, from the ground up. The piers and the block additions get checked for the mud tubes that mean subterranean termites \u2014 wood touching dirt is the invitation, and half the older homes here have a pier or a step sitting in it. The thresholds get the millipede and earwig treatment after the rains, when the mulch stays soaked and they gather in the hundreds along the door lines. The attic gets a listen for the roof rats that run the fence at night, and the garage door sweep gets checked, because a palmetto bug that makes for the porch light will slip under a worn door sweep before morning. The last pass is a short written note: what turned up, what got treated, and the three fixes that matter most \u2014 the sweep, the mulch line, the drain that holds water."
+   ]
+  },
+  "pests": [
+   {
+    "name": "American Cockroaches in the Pump House",
+    "blurb": "The big ones. They raise their young in the damp corners of the pump house and the shed, in the palm boots or the mulch that never quite dries, and on a humid evening they lift off the mulch and make for the porch light, then slip in beneath a worn garage sweep. We treat the drains, the pump-house walls, and the door thresholds, and we point out the worn sweep or the ripped screen that gave them the opening."
+   },
+   {
+    "name": "Ghost Ants at the Well Head",
+    "blurb": "Look for them first on the kitchen sink or the bathroom vanity, tiny amber ants trailing after a drip or a crumb. The colony itself lives outside, at the well head or in the mulch under the pump house. That trail on the counter is only their commute. We set the bait where they eat and seal up the cracks they slipped through \u2014 hitting the trail with spray only breaks the colony apart and sends half of it indoors."
+   },
+   {
+    "name": "Fire Ants on the Septic Lid",
+    "blurb": "A stormy week brings the mounds up around the septic lid and the well pad, along the ditch banks and the front walk, where the kids and the dogs find them first. Bait goes out on the foraging ring and we work the mound, so the queen goes with the workers and the pile stays down, and we time it for a dry stretch between waterings so the treatment holds."
+   },
+   {
+    "name": "Roof Rats on the Rail Fence",
+    "blurb": "They travel the fence tops and the power drops after dark, from the brush along the rail corridor to the citrus behind the parcels, and they slip into the attic through a gap in the soffit or a vent cover chewed loose. The sign is a thump past ten at night and black pellets beside the water heater. We set traps along the routes they already travel, seal the entry in metal, and clear the brush they hide in."
+   },
+   {
+    "name": "German Cockroaches in the Old Kitchens",
+    "blurb": "They move into the warm kitchens in the older homes near the town core \u2014 behind the stove, under the fridge, where the heat never quite leaves and the crumbs never quite stop. The sign is pepper-fine droppings along the kick-plate seams and a stale, sweet smell when a cabinet opens. We set bait in the harborages and work the pipe chases, because a spray in one kitchen only pushes them into the next room."
+   },
+   {
+    "name": "Mosquitoes off the Ditches",
+    "blurb": "Come dusk, the mosquitoes own the front porch here. They rest through the daylight in the shaded brush and the tall grass along the rail corridor, and they lay their eggs in anything that holds water \u2014 a plant saucer left full, a bucket by the shed, a downspout elbow that never drains. We empty or treat every water-holding container we can reach, then we treat the shady shrub bottoms and the fence rows where they hide out through the heat."
+   }
+  ],
+  "process": [
+   {
+    "step": "Read the parcel before the sprayer comes out",
+    "detail": "The rail side, the ditch side, the well and the septic \u2014 which side the water sits on, which outbuildings hold damp, where the brush presses the fence. Then the kitchen and the bathroom, the rooms showing sign, and the attic for the sound the rats make after ten. We take photos of every gap before anything gets treated."
+   },
+   {
+    "step": "Walk the outbuildings first",
+    "detail": "The shed, the pump house, the garage \u2014 the places the house's pests actually live. The pump-house walls, the shed's woodpile, the garage door sweep, the lattice skirting under the deck. We dump out anything holding standing water, clear the mulch off the piers, and flag the sprinkler heads soaking the slab before we treat a single room inside."
+   },
+   {
+    "step": "Band the slab, bait the trails",
+    "detail": "The treatment band runs low and out of sight, along the foundation and around the well pad and the septic lid. Gel bait goes down on the trails the ants already use, dust puffs into the hollow wall spaces and the gaps around the meter box. The shady shrub bottoms get the mosquito treatment where they pass the day. Inside, we treat just the rooms showing sign \u2014 the rest stays exactly as you left it."
+   },
+   {
+    "step": "Leave the list, set the next visit",
+    "detail": "A short written note stays by the sink \u2014 what turned up, what got treated, and what to fix next: a new door sweep, mulch raked back from the piers, the drain cleared, one watering day skipped. The next visit is set by the rain and the mowing season, and anything that comes back between visits is rechecked free."
+   }
+  ],
+  "processIntro": "A visit in Intercession City runs in one order: read the parcel, walk the outbuildings, treat the spots the pests live and raise their young in, and hand over a list the homeowner can actually use."
  }
 }
