@@ -4494,5 +4494,64 @@
    }
   ],
   "processIntro": "A visit in Intercession City runs in one order: read the parcel, walk the outbuildings, treat the spots the pests live and raise their young in, and hand over a list the homeowner can actually use."
+ },
+ "intercession-city/mosquito-control": {
+  "heroLocal": "An Intercession City mosquito evening begins at the ditch, not the door. The sun drops behind the prairie west of US 17/92, the air over the roadside ditches calms, and the mosquitoes lift off the standing water in a thin wave and ride the open ground toward the nearest porch light. There is no lakefront here to blame \u2014 Lake Toho sits six miles east \u2014 and no pond to point at. What bites you hatched in the ditch out front, in the low swale behind the shed, or in the drip tray beneath the pump house, and by the time the chairs come out on the porch, they are already settled in the palmetto edge and along the rail-corridor brush.",
+  "heroService": "Mosquito control in Intercession City works the water you can reach and the cover you can treat. We walk the ditch bank out front first, then the low ground behind the house, the pump house, the well pad, the septic lid, the shed row, and the back acre where the brush meets the fence \u2014 because on a parcel this size the breeding water is spread out, not sitting in one saucer by the door. The tippable water gets tipped, the standing ditch water on your lot gets dosed, and the barrier goes on the porch posts, the shed eaves, and the brush edge where the daytime adults rest, set down toward evening, so the porch is covered before the dusk wave comes off the ditch.",
+  "whyHeading": "Why the ditch out front decides the evening in Intercession City",
+  "whyLead": "Three things keep this town biting when the subdivisions east of Kissimmee have gone quiet. First, the water never leaves: the ditches along 17/92 and the swales in the low prairie stay wet weeks after a storm, and the ground around a well pad and a septic lid never fully dries, even in the dry months, so there is always somewhere for a new hatch. Second, the ground is open: there are no tall hedges and few screen rooms on the older homes here, so the evening breeze carries the dusk wave straight across the lot to an open porch, with nothing to slow it down. Third, the lots are big: a parcel here can run an acre or more, with a shed row, a pump house, and a back acre of brush, and every one of those holds its own water. One coat on the porch does not reach the ditch, and the ditch is where the evening starts.",
+  "whyLocal": "Which water bites you depends on where the lot sits. Along the highway frontage and the rail corridor, the evening rolls in off the ditch bank and the tall grass behind the fence, and the adults pass the day in the palmetto and the brush where the trains pass at night. Out on the wide parcels beyond the town core, it is the outbuildings that set the evening: the drip under the pump house, the puddle at the well pad, the seep around the septic lid, the buckets and the trough by the shed, each one hatching its own biters a short walk from the back door. In the old homes by the town core, where the 1924 streets run past the hotel site, it is the open porch itself: no screen room, no hedge wall, just the porch posts and the eaves, and the barrier has to land on those posts and on the brush edge behind the house, because there is nothing else between the ditch and the chairs.",
+  "localSection": {
+   "heading": "The ditch gets walked before the porch gets treated",
+   "body": [
+    "A visit here starts out front, at the ditch bank along the highway, and works back through the lot: the low swale behind the house, the pump house, the well pad, the septic lid, the shed row, and the brush at the back fence. We tip what tips \u2014 the buckets by the shed, the trough, the drip tray, the saucers by the back step \u2014 treat the standing water that never drains, and put the coat on the porch posts, the shed eaves, and the brush edge before the sun drops, so it is fresh for the wave that leaves the ditch at dusk. The note stays on the kitchen counter: what we tipped, what we dosed, and the low spot that fills again after the next storm.",
+    "Once a hard rain passes, the prairie hollows fill first, and the floodwater hatch lands about a week later, and the eggs that waited dry in the low ground all hatch at once. We return to walk the hollows and the ditch bank and put a new coat down before that second wave finds the porch, and we mark the swale that holds water longest, so the next visit starts there. When the dry weeks come we stretch the time between visits and keep to tipping only, because the ditch water never fully dries, and the porch stays open as long as the barrier holds."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Asian Tiger Mosquitoes",
+    "blurb": "It does the daytime biting on an Intercession City lot. It hatches in the saucer of water by the back step or the drip tray beneath the pump house, then works low around the porch and the shed through the afternoon, long before the dusk wave arrives. We tip the small water it came from and treat the palmetto edge and the shed eaves where it holds, so the afternoon is yours again."
+   },
+   {
+    "name": "Culex Mosquitoes off the Ditch Banks",
+    "blurb": "The dusk crew, and the reason the porch empties before seven. They lift off the standing water in the roadside ditches as the light fails and drift across the open ground to the nearest porch light, biting from dusk until the breeze drops. The ditch water is beyond what one lot can drain, so we put the barrier on the brush edge and the porch posts, standing between the ditch and the porch."
+   },
+   {
+    "name": "Floodwater Mosquitoes",
+    "blurb": "Seven days after a hard rain comes the second wave. The eggs waited dry in the prairie hollows through the dry weeks \u2014 the swale behind the shed, the dip where the drive meets the ditch, the flat patch that stays wet after every downpour. One heavy rain wakes them all together. We come back once the ground has dried enough to walk, check the hollows, and put a fresh coat down before that second wave finds the porch."
+   },
+   {
+    "name": "Biting Midges",
+    "blurb": "You feel them before you see them \u2014 a prickle on the ankles as the evening settles, with nothing on the screen to show for it. They come off the wet muck where the ditch bank stays damp, small enough to pass ordinary mesh on a calm night, and the welts they leave keep itching for days. The wet bank edge and the calm corners behind the shed get the treatment, and we will say it plain when a porch fan beats another visit."
+   },
+   {
+    "name": "No-See-Ums",
+    "blurb": "Dawn and dusk again, in the calm air out behind the shed, by the pump house \u2014 that is where they gather, in the pockets the prairie wind never reaches, and the welts outlast the weekend. We coat the brush edge and the porch posts and point out the still corners, then show where opening the porch to the breeze thins them better than another coat."
+   },
+   {
+    "name": "Stable Flies on the Big Parcels",
+    "blurb": "Dogs, chickens, and brush piles mean stable flies follow. They go for ankles near the kennel and the coop and breed in wet clippings and old bedding, and on a big parcel there is always a pile somewhere. We treat the kennel shade and the fence lines and flag the pile that starts the next hatch."
+   }
+  ],
+  "process": [
+   {
+    "step": "Walk the ditch bank and the outbuildings first",
+    "detail": "We start out front, at the ditch bank along the highway, then work back through the lot: the low swale behind the house, the pump house, the well pad, the septic lid, the shed row, and the brush at the back fence. You will see which water on your own ground hatches the biters, and which evening wave the ditch sends in no matter what we treat."
+   },
+   {
+    "step": "Tip what tips, treat the water that stays",
+    "detail": "The tippable water goes first \u2014 the buckets by the shed, the trough, the drip tray, the saucers at the back step. The water that will not drain \u2014 the ditch pools on your lot, the seep by the septic lid, the birdbath \u2014 gets a treatment that stops the hatch and spares the frogs. We note the swale corners and the low spots on the list, so the next storm leaves less standing water behind."
+   },
+   {
+    "step": "Coat the porch and the brush edge before dusk",
+    "detail": "We put the coat on before the sun drops off the porch, so it is fresh for the dusk wave leaving the ditch. It lands on the porch posts and the shed eaves, the brush edge the evening breeze moves through, and the palmetto where the adults hold through the afternoon. The vegetable patch and the dog's water bowl stay out of the spray, and the dogs stay indoors until the coat dries."
+   },
+   {
+    "step": "Back on the ditch and storm rhythm",
+    "detail": "The visit calendar follows what refills this town: the ditch water that never dries and the prairie storms that refill the hollows. Once a hard rain passes, we begin at the hollows and the ditch bank and put a new coat down; when the dry weeks come, we stretch the time between visits and keep to tipping only. Between visits, tip the buckets once the watering is done, and let us know when the bites pick up in the evening \u2014 we will say straight up if the next visit needs to come sooner."
+   }
+  ],
+  "processIntro": "Every visit runs the same order: check the water first, tip what tips, coat the porch ahead of dusk, and return once the storms refill the hollows."
  }
 }
