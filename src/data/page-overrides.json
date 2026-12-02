@@ -4553,5 +4553,64 @@
    }
   ],
   "processIntro": "Every visit runs the same order: check the water first, tip what tips, coat the porch ahead of dusk, and return once the storms refill the hollows."
+ },
+ "intercession-city/termite-control": {
+  "heroLocal": "The first sign in Intercession City is usually found under the house, not at the door: a mud tube climbing the inside of a pier where the floor joists sit a foot off damp ground, a sill plate soft at the corner where the old addition meets the original block, clear wings scattered across the pump-house step after the year's first warm rain. The houses here are old, the floors are low, and the ground under them never quite dries \u2014 and termites have had a hundred years to learn the way in.",
+  "heroService": "Termite work in Intercession City starts underneath. The wet patch around the septic field, the drip at the pump house, the wet pad by the well \u2014 each one keeps the ground beside it wet deep into the dry months, which leaves the colony sitting right at the footing most of the time. We duck under the pier floor and walk the crawl space with a light, probe the sill where the wood meets the piers, open the tubes on the block, and check every seam where an addition was tied onto the old house through the decades. Then the treatment goes to the colony: a bait ring around the piers and the additions, or a liquid line along the footing, and a termite letter written plain for the closing table.",
+  "whyHeading": "Why low pier floors and wet ground keep Intercession City termites busy",
+  "whyLead": "Three things keep the pressure up here, and all three are built into the houses themselves. First, the floors are low: the older homes sit on piers, and the joists hang a foot above ground that stays damp from the ditch water and the prairie swales, so a subterranean colony can reach the sill without ever climbing a wall. Second, the houses grew in stages: a block addition in the fifties, a back room in the seventies, a porch closed in later, and every seam where new block meets old is a gap the colony can use. Third, the water never goes away: the ditch that runs beside 17/92, the wet patch around the septic field, the drip beneath the pump house \u2014 the ground by the footing stays damp deep into the dry months, and a colony that close to the house does not need to travel far.",
+  "whyLocal": "What drives termites changes with where the house sits. In the old homes along the streets laid out in 1924, close to the town core, age is the driver: a hundred years of framing, heart-pine sills, beadboard ceilings, and a pier floor that has never been lifted, with drywood in the trim and subterraneans under the sill. Along the highway frontage on 17/92, it is the ditch: the low ground beside the road stays wet after each storm, and the tubes climb the block where the ditch water laps the footing. On the wide parcels past the town core, the outbuildings set the pattern: the pump house with its drip, the septic field, the well pad, the plank-floored shed out back \u2014 each holding its own wet band, and the colony moving between the shed and the house along the damp ground. We shape the treatment to the house we are standing in front of, not to a sheet written somewhere else.",
+  "localSection": {
+   "heading": "Start under the floor, not at the porch",
+   "body": [
+    "A visit here starts underneath the house. We duck under the pier floor with a light and walk the crawl space end to end: the sill plate where it sits on the piers, the joists over the damp ground, the corners where the old addition meets the original block, the plumbing wall where the kitchen drain runs down to the dirt. Every tube we find gets opened to see whether workers rebuild it, every soft spot gets probed, and the photos go on the kitchen counter beside a note that lists the finds, the treatments, and the signs to watch before the next swarm.",
+    "After the swarm season ends, we come back and walk the footing again, because the wings on the pump-house step tell us a colony is close even when the tubes are hidden. We open the bait stations around the piers and the additions, look at the pump-house drip, then the wet ground by the septic field, and mark the seam where the new block meets the old, so the next visit begins from that list, not from a guess. When the dry weeks arrive we lengthen the gaps between visits, because the ground by the footing never quite dries out, and the colony never quite leaves."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Eastern Subterraneans under the Pier Floors",
+    "blurb": "The default colony here, nesting in the damp ground beneath the pier floor, sending soil tunnels up the inside of the piers to reach the sill. They need little more than damp earth and a joist a foot off the ground. We cut a tube open and return to see whether the workers have patched it, tap the sill along its length, and show you the drip and the slope that hold the wet against the footing."
+   },
+   {
+    "name": "Formosans in the Old Soffits",
+    "blurb": "A Formosan colony can live overhead and never touch the ground. It settles in a soffit or a hollow wall where the drain from the air conditioner keeps the wood damp, and it grows bigger than any other colony in the state. We look for the carton nests in the soffits above the porch, in the laundry wall, by the drain pipe that runs down to the floor, and at the flat-roof joints \u2014 the places a ground colony never reaches."
+   },
+   {
+    "name": "Drywood Termites in the 1924 Trim",
+    "blurb": "Drywoods live inside the wood and never touch the ground \u2014 the beadboard ceiling in the old front room, the trim around a window that has not been painted in years, the rafters over the shed, the plank floor in the back addition. The sign is a tidy heap of ridged pellets sitting under a small hole in the paint, and we tap the boards that look suspect, sweep the old frass away, and only treat the gallery once fresh pellets prove the colony is still living there."
+   },
+   {
+    "name": "Dampwood Termites where the Pump House Drips",
+    "blurb": "Dampwoods only settle where the wood has stayed wet month after month \u2014 the eave end under the pump-house drip, the fence board that leans on the block, the shower valve that has seeped into the wall all winter. The colonies stay small, so we treat the live wood and then name the real fix: stop the drip, let the wood air out, and leave the colony with nowhere left to live."
+   },
+   {
+    "name": "Carpenter Ants in the Damp Sills",
+    "blurb": "Each spring some of the swarmer calls we get turn out to be ants, carpenter ants at that, and not termites. You can tell them by the pinched waist and the bent antennae; the termites show neither. We trace the trail to where the fine sawdust piles up under a damp sill or a porch post, then bait the nest itself and leave the termite job off the bill."
+   },
+   {
+    "name": "Powderpost Beetles in the Old Floors",
+    "blurb": "Powderposts take the blame for drywood damage more often than any other insect around here. A fine powdery frass shows up under the floorboards and down the trim, and small round openings the adults left behind. We tap the boards first and name the insect before doing anything, because the cure runs in the opposite direction: pull the bad boards out, and coat the sound ones that stay instead of spraying blind."
+   }
+  ],
+  "process": [
+   {
+    "step": "Start underneath, at the piers and the sill",
+    "detail": "We start under the house, where the termites live: the piers the floor sits on, the sill plate along its length, the joists over the damp ground, the seam where the old addition meets the original block, the plumbing wall where the kitchen drain runs down to the dirt. Then the outside: the ditch-side footing, the well pad, the pump-house drip, the septic field, the shed floor \u2014 each one checked with a light and a probe, moisture meter in hand."
+   },
+   {
+    "step": "Show the photos, name the plain options",
+    "detail": "Each tube we open, each wing pile, each pellet scatter gets photographed too, and the clean stretches get one as well. Then the choices in plain words: a bait ring set around the piers and the additions, a liquid line run along the footing, or treating just the wood itself \u2014 each one priced for this house and this roof, the upkeep spelled out beside it, with the termite letter written plain for everyone sitting at the closing table, so the whole table reads the same page, and the treatment starts from there."
+   },
+   {
+    "step": "Treat the colony and keep the yard looking untouched",
+    "detail": "The stations drop in flush with the grass, set low so the mower rolls right over them, and where the grade allows we cut the trench beside the footing instead. Any hole drilled through the porch slab gets closed up before we leave, the dog bowls move out of the way first, and the dirt and the mulch go back where they came from."
+   },
+   {
+    "step": "Back once the swarm season ends",
+    "detail": "It never lets up here, so we return once the swarm season is over, after the summer storms have moved on. Then we open the stations around the piers, walk the footing a second time, and look over the porch light and the pump-house step a few days after a warm rain. If the drip has moved or the grade has shifted, the plan moves with it."
+   }
+  ],
+  "processIntro": "Termite work in Intercession City starts underneath: walk the crawl space, photograph what is moving, carry the treatment right to the colony and leave the yard as we found it, then come back when the spring swarm is done."
  }
 }
