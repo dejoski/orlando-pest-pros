@@ -4612,5 +4612,64 @@
    }
   ],
   "processIntro": "Termite work in Intercession City starts underneath: walk the crawl space, photograph what is moving, carry the treatment right to the colony and leave the yard as we found it, then come back when the spring swarm is done."
+ },
+ "intercession-city/rodent-control": {
+  "heroLocal": "In Intercession City the scratching overhead usually starts out back, not in the attic: something has been traveling the brush beside the rail line, working the fence line parcel by parcel, and it found the one soffit board that rotted soft above the porch. These are big brushy lots: sheds in a row out back, a pump house, a well head, and each of those structures gives rats a place to live a short dash from the kitchen door.",
+  "heroService": "Rodent work here begins at the back fence, with a walk along the brush line where the parcels meet the rail corridor, checking the sheds and the pump house for burrows and rub marks; then we read the house itself: the skirting gaps under the older pier homes, the soffit corners, the pipe runs where the well line comes through the floor. Traps sit where the animals pass every night, the openings get closed in metal, and we come back to read what the traps and the droppings say before calling it done.",
+  "whyHeading": "Why the brush, the sheds and the skirting keep Intercession City rodents fed",
+  "whyLead": "Three features of these parcels do the rodents' work for them. First, the cover never ends: palmetto thickets, brush along the rail line and uncut back acres run right up to the shed row, so a rat can cross the whole property without crossing open ground. Second, the outbuildings feed them: feed sacks in the shed, a dog bowl by the pump house door, fallen oranges under the backyard tree. Third, the houses sit open underneath: pier floors with skirting that has gaped at the corners, crawl spaces a raccoon could stroll through, and soffits on the older homes that have not been tight since the last roof went on.",
+  "whyLocal": "Where the house sits decides which rodent you get. On the old grid near the town center, the problem is house mice in the wall voids and roof rats coming off the oak limbs onto the porch roof. Along the rail corridor, the brush does the delivering: roof rats run along the fence rails and the palmetto fringe and come in over the roofline. Beyond the core, on the wide parcels, the ground animals rule \u2014 Norway rats burrowed at the pump-house slab and cotton rats in the back-acre brush, pushing into the shed row whenever a storm floods their cover. We set the plan by the parcel we are standing on, because the pump-house rat and the mouse inside the 1924 walls are two different trades that happen to share a name.",
+  "localSection": {
+   "heading": "Start at the back fence, finish at the skirting",
+   "body": [
+    "A visit here starts where the animals live, out at the brush line. We walk the fence where the parcel meets the rail corridor, read the runs worn through the palmetto fringe, check the shed floor and the feed storage, and look for burrow mouths by the pump house, then the well pad. Only then do we read the house: skirting corners, crawl-space door, soffit ends, the gaps where the well line and the AC lines come through. The finds go on paper with the trap map, so you can see exactly where each animal was living and how it was getting in.",
+    "Sealing day is carpentry as much as pest work. Skirting gets backed with hardware cloth where it has gaped, soffit corners get metal, the crawl-space door gets a frame that actually closes, and the pipe gaps get collars instead of foam. Traps stay on the interior runs until two checks in a row come back empty, and we give the brush line a second look at the follow-up, because a cleared run through the palmettos fills back in within a season if nobody is watching it."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Roof Rats along the Rail Corridor",
+    "blurb": "The brush behind the parcels is their road. They move along fence rails and the palmetto fringe after dark, come up the oak limbs, over the porch posts, and slip in where a soffit board has gone soft. The sign is blunt-ended droppings under the backyard citrus and a scrabbling overhead that starts once the house goes quiet. We trap the attic runs and seal the roofline openings they used."
+   },
+   {
+    "name": "Norway Rats at the Pump House",
+    "blurb": "Ground rats, and they stay low: burrow mouths at the pump-house slab, a greasy rub where the path passes the well pad, gnawed corners on the feed sacks in the shed. They rarely climb, so the work is at ground level \u2014 burrows collapsed and watched, stations along the run, and the feed moved into cans with lids before the first trap goes down."
+   },
+   {
+    "name": "House Mice in the 1924 Walls",
+    "blurb": "The old homes on the original grid give mice a whole highway system: wall voids behind beadboard, the gap beneath the back door, the opening where the sink drain drops through the floor. Rice-sized droppings in the drawers and gnawed edges on stored boxes are the usual first sign. We seal the floor-level gaps and trap the kitchen runs until the drawers stay clean."
+   },
+   {
+    "name": "Cotton Rats in the Back-Acre Brush",
+    "blurb": "Field rats that want nothing to do with the house \u2014 until the brush floods. A hard storm drowns their cover in the palmettos and the low back acre, and by morning they are in the sheds and under the skirting. Clearing the runs and tightening the shed bases sends most of them back out; the stubborn ones get trapped at the brush edge, not in the house."
+   },
+   {
+    "name": "Gray Squirrels in the Soffit Corners",
+    "blurb": "Squirrels treat the older soffits like a door that was left open for them. They chew the corner where two boards meet, den over the bedroom, and shred insulation for the nest. We find the chew point, give them a one-way way out, and back the repair with metal so the next squirrel reads it as a wall, not an invitation."
+   },
+   {
+    "name": "Bats under the Shed Roof",
+    "blurb": "A small colony under a shed roof or in the gable of an old outbuilding is common out here, and the droppings below the roost give it away. Bats eat their weight in night insects, so the job is exclusion, not removal for its own sake: a one-way exit fitted after the young can fly, then the gap sealed once the roost is empty."
+   }
+  ],
+  "process": [
+   {
+    "step": "Walk the brush line before the house",
+    "detail": "We start outside, where the animals actually live: the fence line along the rail corridor, the palmetto fringe, the outbuildings, and the gear clustered at the well head and the pump house. Burrow mouths, rub marks and worn runs get marked first. Then the house gets read the same way \u2014 skirting, crawl-space door, soffits, pipe entries \u2014 with a light, from the ground and from a ladder, so the trap plan is built on the routes in use, not on guesses."
+   },
+   {
+    "step": "Set traps where the sign leads",
+    "detail": "Traps and stations are placed where the sign leads: along the attic runs under the droppings, at the burrow mouths by the pump house, behind the feed storage, where the cotton rats push in from the brush edge. Nothing is scattered at random. Each set is mapped and numbered, and the map goes to you with the first report, so the follow-up visit reads like a scorecard instead of a fresh search."
+   },
+   {
+    "step": "Close the way in with metal and mesh",
+    "detail": "Once the animals inside are out, the openings close for good: hardware cloth behind the gaped skirting, metal at the soffit corners, a crawl-space door that latches, collars around the pipes where they come through the floor. Foam and caulk alone are a snack to a rat, so anything a tooth can work gets a metal backing."
+   },
+   {
+    "step": "Come back and read the scorecard",
+    "detail": "Two follow-up checks are part of the job here, because a quiet week can just mean the animals moved to the other shed. We re-read the trap map, check the seals for fresh gnawing, look at the brush line for new runs, and only sign off when the sets come back empty twice running and the droppings have stopped appearing."
+   }
+  ],
+  "processIntro": "Rodent work in Intercession City runs outside-in: read the brush and the outbuildings first, trap the routes in use, close the openings in metal, then come back twice to prove it held."
  }
 }
