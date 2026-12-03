@@ -21,12 +21,14 @@ const { c } = Astro.props;
 // Hand-written hub overrides (de-templating): when a city slug has an entry
 // under the "hub" key in data/page-overrides.json, its fields replace the
 // matching cities.json values below. Cities without an entry render exactly
-// as before.
+// as before. "answerBlock" is an optional extra: a plain-language Q&A block
+// rendered under the hero when present.
 const hubOv: any = (pageOverrides as Record<string, any>)["hub"]?.[c.slug] ?? null;
 const title = hubOv?.title ?? c.title;
 const metaDescription = hubOv?.metaDescription ?? c.metaDescription;
 const h1 = hubOv?.h1 ?? c.h1;
 const intro = hubOv?.intro ?? c.intro;
+const answerBlock = hubOv?.answerBlock ?? null;
 const canonical = `${SITE_URL}/locations/${c.slug}/`;
 const crumbs = [
   { name: "Home", url: "/" },
@@ -90,6 +92,19 @@ const sectionEyebrows = ["Why it matters here", "Good to know", "Pest prevention
       </div>
     </div>
   </section>
+
+  {answerBlock && (
+  <section aria-labelledby="hub-answer-heading" class="bg-white py-20 lg:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="text-sm font-bold uppercase tracking-[0.14em] text-pine-700">In plain terms</p>
+        <h2 id="hub-answer-heading" class="mt-3 font-display text-3xl tracking-tight text-ink-900 sm:text-4xl">{answerBlock.heading}</h2>
+        <div aria-hidden="true" class="mt-5 h-1 w-16 rounded-full bg-gold-400"></div>
+        <p class="mt-6 leading-relaxed text-ink-600">{answerBlock.body}</p>
+      </div>
+    </div>
+  </section>
+  )}
 
   {flip ? (
     <><CityNeighborhoods c={c} bordered={false} /><CityPressure c={c} variant="list" /></>
