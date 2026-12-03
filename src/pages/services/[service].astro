@@ -9,6 +9,7 @@ import { SITE_URL, CONTACT_LABEL, telLink, SERVICE_AREA } from "../../config";
 import { serviceSchema, faqSchema, breadcrumbSchema, localBusinessSchema, jsonLd } from "../../lib/schema";
 import servicesData from "../../data/services.json";
 import citiesData from "../../data/cities.json";
+import guidesData from "../../data/guides.json";
 
 export async function getStaticPaths() {
   return servicesData.services.map((s) => ({ params: { service: s.slug }, props: { s } }));
@@ -22,6 +23,10 @@ const crumbs = [
   { name: s.name, url: `/services/${s.slug}/` },
 ];
 const others = servicesData.services.filter((x) => x.slug !== s.slug);
+// Homeowner guide for this service, if one exists (guides.json): linked
+// from the service page so guides are reachable through the internal
+// link graph, not only via the sitemap.
+const guide: any = (guidesData as any).guides.find((g: any) => g.service === s.slug) ?? null;
 const sectionEyebrows = ["Orlando Pest Pros", "Good to know", "Pest prevention", "Local insight"];
 const schemaHtml = jsonLd(
   serviceSchema({ name: s.name, description: s.metaDescription, url: `/services/${s.slug}/` }),
@@ -184,6 +189,17 @@ const schemaHtml = jsonLd(
       </ul>
     </div>
   </section>
+
+  {guide && (
+    <section aria-labelledby="guide-heading" class="border-t border-slate-200 bg-white py-14 lg:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <p class="text-sm font-bold uppercase tracking-[0.14em] text-pine-700">Homeowner guide</p>
+        <h2 id="guide-heading" class="mt-3 font-display text-2xl tracking-tight text-ink-900 sm:text-3xl">
+          <a href={`/guides/${guide.slug}/`} class="underline decoration-gold-400 decoration-2 underline-offset-4 hover:text-pine-800">{guide.h1}</a>
+        </h2>
+      </div>
+    </section>
+  )}
 
   <section aria-labelledby="related-heading" class="border-t border-slate-200 bg-cream-50 py-20 lg:py-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
