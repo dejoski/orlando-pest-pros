@@ -4681,5 +4681,64 @@
    }
   ],
   "processIntro": "Rodent work in Intercession City runs outside-in: read the brush and the outbuildings first, trap the routes in use, close the openings in metal, then come back twice to prove it held."
+ },
+ "intercession-city/bed-bug-treatment": {
+  "heroLocal": "The call in Intercession City rarely starts with a bite. It starts when somebody opens the spare room \u2014 the one that stays shut for months between visits \u2014 and finds rust-colored specks along the mattress seam of a bed nobody has slept in since spring. These are old houses with grown kids and grandkids cycling through, furniture arriving from estate sales and family cleanouts, and a spare bed is exactly where a hitchhiking bug settles and waits.",
+  "heroService": "Bed bug work here is a search before it is a treatment. We go through every place people sleep in the house \u2014 the spare-room bed first, then the master, the couch the grandkids crash on, the recliner in the front room \u2014 checking seams, tufts, box springs and the backs of headboards with a flashlight and a seam card. What we find decides the treatment: heat and detailed seam work where they are living, traps where we need proof, and a second visit on the calendar before we ever use the word clear.",
+  "whyHeading": "Why spare rooms and secondhand furniture keep Intercession City bed bugs quiet for months",
+  "whyLead": "Bed bugs spread here the slow way, and three habits of these houses help them. First, the spare room: a bed that gets slept in a handful of nights a year can carry a colony through a whole season before anyone sleeps in it long enough to notice. Second, the furniture trail: recliners, couches and bed frames move between family houses, estate sales and yard sales out here, and a single infested recliner can seed a whole front room. Third, the houses themselves: beadboard walls, wide baseboards and old bed frames give a flat insect a hundred seams to vanish into within a foot of where people sleep.",
+  "whyLocal": "The pattern changes with the house. In the old blocks near the core, the pattern is guests: family driving in from Orlando or Tampa for the weekend, suitcases dropped on the spare bed, with the first sign found by whoever makes the bed after they leave. On the highway frontage rentals, it is turnover: shorter stays, more suitcases, and a landlord who hears about it from the next tenant. On the wide parcels, it is the furniture: a couch from a relative's cleanout, a recliner off a porch sale, carried into the house with the colony already riding in the seams. We ask where the furniture came from and who has slept where before we lift a single mattress, because the answer usually names the room to start in.",
+  "localSection": {
+   "heading": "The spare room gets checked first, every time",
+   "body": [
+    "Every visit here starts in the room that gets opened least. We strip the spare bed down to the frame, run a card down the mattress seams and under the box spring, lift the headboard away from the wall, and check the baseboard gap behind it, because a colony in a closed room has had months to spread from the bed into the wall. Then the rooms people actually use: master bed, couch cushions, the recliner, the kids' bunks when family is in town. Each room gets a verdict on paper \u2014 clear, suspect, or active \u2014 so the treatment plan matches the map instead of a guess.",
+    "After treatment, the spare room stays under watch the longest. Interceptor cups go under its bed legs, the bedding gets washed hot before the next visit from family, and we come back in two weeks to read the traps and re-check the seams. A room that sits empty is where a missed pocket survives, so it is the room we refuse to sign off on early \u2014 when the spare room reads clean twice, the house is done."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Bed Bugs in the Guest Room",
+    "blurb": "The classic colony here lives where nobody sleeps: the guest bed in the closed-off room, feeding the few nights a year it gets used and fasting quietly between visits. Look for rust specks along the mattress seam and shed skins bunched at the box spring corners. We treat the whole sleeping setup \u2014 frame, baseboards, the chair beside the bed \u2014 not just the mattress."
+   },
+   {
+    "name": "Rust Spots on the Spare-Room Sheets",
+    "blurb": "Often the first evidence is laundry, not bites: small rust-brown spots on the sheet near the pillow, or black pepper flecks along the seam when the bed gets changed after family leaves. Some people never react to the bites at all, which is how a spare room hides a colony for a season. Show us the sheet before you wash it \u2014 those spots tell us where to start looking."
+   },
+   {
+    "name": "The Recliner from the Estate Sale",
+    "blurb": "Upholstered furniture is the delivery truck. A recliner or couch from an estate sale, a family cleanout or a porch sale can carry bugs deep in the seam folds where the fabric meets the frame, and they walk out at night once the piece is in your front room. We inspect secondhand pieces seam by seam \u2014 ideally in the garage, before they ever get carried inside."
+   },
+   {
+    "name": "Suitcase Bugs after a Trip",
+    "blurb": "A weekend in a hotel or a stay with relatives ends the same way here: the suitcase lands on the bed to be unpacked. Any hitchhiker in the bag is now on the mattress. What stops it is not a spray \u2014 it is a habit: bags opened on the porch or the laundry floor, clothes straight into the hottest wash, and the suitcase stored out in the shed instead of under the bed."
+   },
+   {
+    "name": "German Roaches in the Kitchen",
+    "blurb": "Half the bed bug calls that start with a photo turn out to be these. German roaches are smaller, faster and kitchen-bound \u2014 behind the fridge, in the hinge of a cabinet, around the coffee maker \u2014 and they do not bite sleepers. The treatments share nothing, so we name the insect first; if it is roaches, the job moves to the kitchen and the bed bug bill goes away."
+   },
+   {
+    "name": "The Fuzzy False Alarm in the Window Tracks",
+    "blurb": "The other regular suspect. Carpet beetle young are small, striped and fuzzy, and they graze on wool, feathers and the lint packed along baseboards \u2014 their shed skins in a bedroom window track start plenty of panics. They never bite; the marks people blame on them come from something else. We vacuum the harborages out and save you the treatment if the evidence says beetles."
+   }
+  ],
+  "process": [
+   {
+    "step": "Search every sleeping surface first",
+    "detail": "We start where people sleep and work outward: spare bed, master bed, couch, recliner, bunks. Mattress seams, box spring undersides, headboard backs, baseboard gaps \u2014 each checked by flashlight, and each room marked clear, suspect or active on a written map. Photos of anything we find go to you before treatment is discussed, so the plan starts from evidence you have seen yourself."
+   },
+   {
+    "step": "A prep list that fits a lived-in house",
+    "detail": "Prep here is laundry and access, not emptying the house. Bedding and the clothes from the affected rooms go into bags, then through the hottest wash and dry the machines will run. Beds get pulled from the walls, the spare room gets uncluttered enough to treat its baseboards, and the furniture that arrived secondhand gets flagged for a seam-by-seam inspection. We hand you the list in writing, room by room, the day before."
+   },
+   {
+    "step": "Steam and detail in the harborages",
+    "detail": "Treatment follows the map: heat and steam for the mattress seams, box springs and upholstered pieces where the colony is living, targeted treatment worked into the frame joints, baseboard gaps and recliner folds where they hide between feeds. The goal is the harborages, not a fog over the whole house \u2014 a bed bug two feet from the bed never touches a general spray."
+   },
+   {
+    "step": "Recheck before anyone calls it clear",
+    "detail": "Bed bugs are declared gone on evidence, not on a date. Interceptor cups sit under the bed legs of every room that was active or suspect, and we return in about two weeks to read them and re-run the seams. If a pocket survived \u2014 usually in the room that sits empty \u2014 it gets treated on that visit, and the clock starts again."
+   }
+  ],
+  "processIntro": "Bed bug work in Intercession City is search-led: map every sleeping surface, prep by the room, treat the seams they actually live in, then prove it is over with traps and a second look."
  }
 }
