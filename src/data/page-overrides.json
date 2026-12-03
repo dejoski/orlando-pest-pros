@@ -4864,5 +4864,64 @@
    }
   ],
   "processIntro": "Pest control in Campbell is water-led: walk the ditch line and the low ground first, treat where the trails actually run, seal the small openings, then set the visit rhythm to the rain."
+ },
+ "campbell/termite-control": {
+  "heroLocal": "The first termite sign in Campbell is rarely a swarm. It is a mud tube the width of a pencil climbing the stem wall inside the garage, found while you are looking for something else \u2014 or a closet floor that gives a little underfoot in a cottage that has sat on damp ground since before the Trail was widened. These lots drain slowly toward the creek ditches, the soil against the slab stays wet, and a colony under the footing can work for years before it shows itself indoors.",
+  "heroService": "Termite work in Campbell starts at the footing. We walk the stem wall inside and out, open the tubes we find to see whether they are worked, probe the closet floors and the baseboards in the rooms that share a wall with the garage, and check the wet places \u2014 the AC pad, the hose bib, the corner where the lot holds water against the house. Then the work targets the colony where it sits: bait stations ringed in the soil beside the footing, or a liquid treatment trenched along it, with the letter written plain when the house is being sold.",
+  "whyHeading": "Why damp soil and slab cracks keep Campbell termites under the footing",
+  "whyLead": "The pressure here is built into the ground and the foundations. First, the water: lots that shed slowly toward the Shingle Creek ditches keep the soil beside the footing damp well past the rains, and damp soil at a slab edge is an open door to a subterranean colony. Second, the slabs themselves: hairline cracks, the joint where a porch or a garage was added, the pipe entries through the floor \u2014 each one is a passage a tube can follow indoors. Third, the housing mix: older cottages with wood trim and porch posts near the soil, and new infill where fresh sod hides the grade against the stem wall, give colonies both food and cover.",
+  "whyLocal": "Where the house sits decides the shape of the job. In the older cottages, age leads: decades of framing, trim that goes years between paint, porch posts close to damp ground, and drywood colonies living in the wood itself. For the new infill houses the problem is the grade: turf laid over scraped fill, mulch banked at the stem wall, tubes reaching the slab edge without ever showing above the grass. In the rentals, it is turnover: a colony found at a sale or a lease change, with a closing date attached and a letter that has to say exactly what was found and what was done. We shape the work to the house in front of us, because cottage framing and an infill slab fail in different ways to the same insect.",
+  "localSection": {
+   "heading": "The garage wall tells the truth first",
+   "body": [
+    "A visit here starts in the garage, because the stem wall inside it is where Campbell colonies introduce themselves: tubes climbing from the slab joint, shelter tubes behind stored boxes, wings on the windowsill the morning after a warm rain. From there we work the footing outside \u2014 the AC pad, the hose bib, the beds against the wall, the corner that ponds \u2014 then the interior rooms that share the garage wall, probing baseboards and closet floors. Every find gets photographed and marked on a sketch of the house, so the treatment plan and the letter rest on the same map.",
+    "After the swarm season we walk the footing again. The stations ringing the slab get opened and read, the garage wall gets a second look, and any tube rebuilt since the treatment gets cut and checked for workers. On lots this wet the colony pressure never fully leaves \u2014 it moves with the water \u2014 so the follow-up is where we learn whether the line is holding or the ground has shifted it, and the plan adjusts to what the stations say."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Eastern Subterraneans at the Stem Walls",
+    "blurb": "The default colony on these lots, living in wet soil along the footing and running tubes up the stem wall, through slab cracks and along pipe entries. The garage is their favorite front door. We open a tube and check it days later for rebuilding, sound the baseboards on the shared wall, and show you the mulch line and the grade holding the wet against your slab."
+   },
+   {
+    "name": "Formosans in the Wet Soffits",
+    "blurb": "A Formosan colony does not need the ground at all. It settles where the AC drain keeps wood damp \u2014 a soffit, a hollow wall, the framing over a flat porch roof \u2014 and can outgrow every other colony in Florida. We hunt carton nest material in the soffit runs, the laundry wall, the flat-roof joints a ground inspection would never reach."
+   },
+   {
+    "name": "Drywood Termites in the Cottage Trim",
+    "blurb": "Drywoods never leave the wood they are in: the window trim in the older cottages, a porch post, the rafters over the garage, a piece of hardwood furniture that has been in the family for years. You find them by the droppings: a little cone of gritty pellets beneath a hole no wider than a pin, usually under a window frame or a porch post. We sound the boards with a tap, brush away the old pellets, and treat a gallery only when fresh pellets say something is still living in it."
+   },
+   {
+    "name": "Dampwood Termites by the Slow Leaks",
+    "blurb": "Dampwoods only move into wood that stays wet year-round \u2014 the wall beneath a shower valve that has wept all winter, the eave board under a drip edge, the fence board leaning on the house. Their colonies stay small. We treat what is infested, then point at the plumbing: let that wood dry and a dampwood colony has no home left."
+   },
+   {
+    "name": "Carpenter Ants in the Wet Sills",
+    "blurb": "Plenty of spring swarmer calls on these blocks are carpenter ants in a termite costume \u2014 look for the pinched waist and elbowed antennae. They nest in wood gone soft from wet: a sill below a dripping hose bib, a punky window frame. We follow the evening trail home to the nest and treat it there, and the termite work never reaches an invoice."
+   },
+   {
+    "name": "Powderpost Beetles in the Cottage Floorboards",
+    "blurb": "On the older blocks, powderposts get blamed for half the drywood damage in town. Fine, floury frass under a floorboard and a scatter of small round holes are their signature. The cure points the opposite direction from termites: bad boards get pulled, sound boards get coated, and nobody sprays for a colony that was never there. Naming the insect first is the whole job."
+   }
+  ],
+  "process": [
+   {
+    "step": "Begin in the garage, at the stem wall",
+    "detail": "We begin where the colonies show themselves: the stem wall inside the garage, the slab joint, the closet floors, the baseboards on the shared wall. Then outside \u2014 the footing, the AC pad, the hose bib, the beds and the corner that ponds. Each tube, wing pile and soft spot is photographed and sketched onto a plan of the house before any treatment is discussed."
+   },
+   {
+    "step": "Lay out the evidence and the choices",
+    "detail": "The sketch and the photos go in front of you with the choices in plain language: bait stations ringed at the footing, a liquid trench run along it, or spot-treating the wood itself where a drywood gallery is proven \u2014 each priced for this house, upkeep written beside it, and the letter written plain when a sale or a lease depends on it. You choose from evidence, not from a pitch."
+   },
+   {
+    "step": "Hit the colony, leave the yard untouched",
+    "detail": "The stations sit down in the turf, below the mower's path entirely; where the slope allows, the trench hugs the footing. Any drilling through a porch or garage slab gets filled before we go, the stored boxes go back where they were, and the soil and mulch return to their lines. The house should look untouched; only the colony's situation changes."
+   },
+   {
+    "step": "The post-swarm check",
+    "detail": "Once the swarm season has passed we return and read the stations, then walk the garage wall, then the wet corners, a second time. Fresh wings or a rebuilt tube mean a colony is still within reach, and the plan moves with what we find \u2014 on ground that stays this wet, the follow-up is not a courtesy, it is half the treatment."
+   }
+  ],
+  "processIntro": "Termite work in Campbell starts at the footing: read the stem wall, walk the garage, photograph what is active, put the treatment on the colony itself, then come back after the swarm to check the line held."
  }
 }
