@@ -1,7 +1,17 @@
 {
   "hub": {
     "apopka": {
-      "metaDescription": "Pest control in Apopka, FL — from nursery-belt ants and roaches to Wekiva mosquitoes and armadillos digging up big lots. Compare local providers and request a quote."
+      "metaDescription": "Pest control in Apopka, FL — from nursery-belt ants and roaches to Wekiva mosquitoes and armadillos digging up big lots. Compare local providers and request a quote.",
+      "answerBlock": {
+        "heading": "Pest control in Apopka, in plain terms",
+        "body": "Apopka homes deal most with ants, cockroaches, spiders, and rodents moving in from the area's lakes, nurseries, and greenhouses, plus mosquitoes after rain. A first service normally starts with an inspection — where pests are getting in matters as much as spraying — followed by treatment inside and out. Ask any provider to confirm pricing, preparation, and follow-up in writing before you book."
+      }
+    },
+    "st-cloud": {
+      "answerBlock": {
+        "heading": "What does pest control in St. Cloud cover?",
+        "body": "A general service targets the pests this area actually gets: ants (fire ants and ghost ants, especially in newer developments), cockroaches, spiders, earwigs, and palmetto bugs, treated inside and around the perimeter of the home. St. Cloud's lake damp and year-round warmth mean pests here don't take a winter off, so most homes are served on a recurring schedule rather than one visit — your provider should confirm in writing what each visit covers, what it costs, and what happens if pests come back between visits."
+      }
     }
   },
   "st-cloud/bed-bug-treatment": {
