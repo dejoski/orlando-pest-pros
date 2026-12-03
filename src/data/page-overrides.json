@@ -4805,5 +4805,64 @@
    }
   ],
   "processIntro": "Wildlife work here runs sign first, exit second, metal last: read what the animal left behind, let it out on its own, seal the entry properly, then come back in a week to prove it held."
+ },
+ "campbell/general-pest-control": {
+  "heroLocal": "Campbell is the in-between ground south of Kissimmee: a Campbell address, a Kissimmee zip code, and lots that behave like neither suburb nor country. The blocks off Orange Blossom Trail back onto ditches that drain toward Shingle Creek, and once an afternoon storm passes, the low corners hold water for days. One street is on city water; the next still runs on well water and a septic tank. The bugs read that map better than anyone, and they move in wherever the damp sits longest.",
+  "heroService": "Pest control in Campbell starts with the water. We walk the ditch line and the low corners of the lot first, then the mulch beds and irrigated foundation beds against the house, which is where the trails begin. Treatment follows the ground: a band at the base where the crawlers cross, bait where the ant trails run, the weep holes and door sweeps dealt with in the same visit rather than as an afterthought. On lots this wet, a single dry-season visit is a pause, not a plan \u2014 the rhythm here follows the rain.",
+  "whyHeading": "Why slow ditches and low lots keep Campbell busy long after Kissimmee dries out",
+  "whyLead": "Three things about this ground keep the pressure on. First, the drainage: the ditches along the Trail and the low lots near the creek shed water slowly, so the soil against the foundation stays damp for days after the streets a mile north have dried. Second, the mix of houses: older Florida cottages with tired seals sit beside new infill with open weep holes and rentals that change tenants \u2014 and pest pressure \u2014 every year. Third, the beds: deep mulch and irrigated plantings run right up to the walls, giving roaches and ants a shaded, watered corridor that ends at your baseboards.",
+  "whyLocal": "The pattern shifts street by street. On the older cottage blocks, the house itself is the problem: pipe gaps, cracked door sweeps and damp closets feeding silverfish and roaches. On the new infill streets, it is the landscaping \u2014 fresh sod over scraped fill, mulch still deep against the stem wall, weep holes left open for anything that walks. On the bigger semi-rural lots toward the creek, the field edge rules: fire ants in the sunny strips, rats working the fence lines, mosquitoes rising off the backwater at dusk. We read which Campbell you live in before we treat, because the cottage and the infill house need different first moves.",
+  "localSection": {
+   "heading": "Start where the water sits, not where the bug lands",
+   "body": [
+    "A visit here begins outside, at the wet places. We walk the ditch frontage and the low corner where the lot ponds, check the mulch depth against the stem wall, and look at the irrigation heads that keep the foundation beds wet between rains. Inside, the route is the damp one: under the sinks, behind the fridge, the closets that never quite dry, the garage corners where the weather stripping has been chewed. The finds go on a written list with the treatment matched to each, so you can see the reasoning instead of just the spray.",
+    "Then we talk about the ground itself, because half of Campbell's pest pressure is a drainage fact wearing a bug costume. Mulch pulled back a few inches from the wall, a ditch edge kept cut, saucers under the pots emptied after storms \u2014 small changes that decide whether the treatment holds through the wet months. We set the follow-up rhythm to the rain: closer together while the lots stay wet, wider in the dry stretch, and adjusted when a street's pattern changes."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Palmetto Bugs in the Mulch Beds",
+    "blurb": "The big American roaches live outside here \u2014 in the mulch, the sewer boxes, the shed, the woodpile \u2014 and wander in beneath the garage door or a tired door sweep after dark. One on the stove at midnight started out in the flower bed. We treat the beds and the base of the house where they stage, and name the sweep or gap that let the last one in."
+   },
+   {
+    "name": "Ghost Ants through the Weep Holes",
+    "blurb": "Tiny, pale and sweet-toothed, ghost ants run from the irrigated foundation beds straight through the weep holes and window frames into the kitchen. Spraying the trail backfires \u2014 the colony buds and you get two problems; the fix is bait placed where the trails begin outside, carried back to the nest in the wall. Cottages and brand-new infill get them in equal measure."
+   },
+   {
+    "name": "Fire Ants in the Sunny Strips",
+    "blurb": "Fire ants take the open ground: the sunny strip by the driveway, the bare patch by the mailbox, the field edge behind the bigger lots. The mounds look quiet until a mower or a bare foot argues with one. We treat mound by mound and then broadcast the lot, because on the semi-rural blocks the next colony is already marching in from the fence line."
+   },
+   {
+    "name": "German Roaches in the Rental Kitchens",
+    "blurb": "With Campbell's rental churn, German roaches arrive the way they always do \u2014 in a box, a used appliance, a tenant's groceries \u2014 and set up behind the fridge and in the cabinet hinges. They breed faster than a monthly spray can chase, so the work is crack-and-crevice treatment plus the unglamorous part: what has to be cleaned, sealed or thrown out for it to hold."
+   },
+   {
+    "name": "Mosquitoes off the Shingle Creek Ditches",
+    "blurb": "Ask anyone on a low lot: the walk to the mailbox at dusk is a negotiation. The ditches and the creek backwater hatch them for days after a storm, and they rest in the jasmine and under the low decks until evening. We treat the resting cover and the standing water we can reach, and we will tell you straight which part is the county's ditch and which part is yours."
+   },
+   {
+    "name": "Silverfish in the Damp Closets",
+    "blurb": "The older cottages grow these in the places that never dry: the back closet, the box of papers in the garage, the bathroom wall with the slow leak. Silverfish eat glue, paper and fabric sizing, and they are a moisture report before they are a pest. We treat the harborages, then point at the damp that is feeding them \u2014 fix the wet and the silverfish lose their reason to stay."
+   }
+  ],
+  "process": [
+   {
+    "step": "Walk the ditch line before anything gets sprayed",
+    "detail": "We start at the wettest ground and work toward the house: ditch frontage, the low corner, mulch depth at the stem wall, irrigation overspray, then the garage and the interior damp spots. What we find gets written down with the treatment matched to it, and the list is yours before any product comes out \u2014 on ground like this, the inspection is the part that decides whether the visit works."
+   },
+   {
+    "step": "Treat the beds, the base and the trails",
+    "detail": "Treatment follows the map the walk produced: a band around the base of the walls where the crawlers cross, bait on the ant trails at their source in the beds, crack-and-crevice work in the kitchens that need it, and the resting cover treated where mosquitoes spend the day. Nothing is fogged over the whole lot on principle \u2014 the product goes where the sign says the pests live."
+   },
+   {
+    "step": "Screen the weep holes, renew the sweeps",
+    "detail": "The small openings are the whole game on these houses: weep holes screened so the wall still breathes, door sweeps replaced where daylight shows, pipe gaps collared where they come through the wall, garage stripping renewed where the rats have chewed it. A treatment that skips the openings just rents you the same problem, and we would rather sell you the fix once."
+   },
+   {
+    "step": "Set the rhythm to the wet ground",
+    "detail": "Campbell lots do not dry on the calendar, so the follow-ups do not either. While the ditches are holding water we come closer together; in the dry stretch we widen the gap and check the seals and the beds instead. Each visit ends with the list updated \u2014 what moved, what held, what the rain did \u2014 so the plan tracks your lot, not a route sheet."
+   }
+  ],
+  "processIntro": "Pest control in Campbell is water-led: walk the ditch line and the low ground first, treat where the trails actually run, seal the small openings, then set the visit rhythm to the rain."
  }
 }
