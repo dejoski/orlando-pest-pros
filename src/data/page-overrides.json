@@ -4746,5 +4746,64 @@
    }
   ],
   "processIntro": "Bed bug work in Intercession City is search-led: map every sleeping surface, prep by the room, treat the seams they actually live in, then prove it is over with traps and a second look."
+ },
+ "intercession-city/wildlife-removal": {
+  "heroLocal": "The wildlife call in Intercession City usually starts at daylight: a side yard that was smooth at supper looks plowed by morning, shallow cones dug through the sod in a wandering line that ends at the palmettos. Or it starts at night, with heavy thumps over the bedroom ceiling and the trash can lid in the road. These parcels back onto brush, pasture and rail-side woods, and the animals treat the fence line as a suggestion.",
+  "heroService": "Wildlife work here is exclusion, done in the right order. First we name the animal off the sign it leaves \u2014 rooting, tracks, droppings, the hour it makes noise. Then it gets an exit: a one-way flap at the attic opening, a trench-and-mesh barrier where the armadillos dig in, the den under the shed emptied before anything is sealed. Only with the space empty and the young accounted for do we close the entry in metal, so the same visitor is not back next week with a new door chewed beside the old one.",
+  "whyHeading": "Why brush, pasture and loose skirting keep Intercession City wildlife moving in",
+  "whyLead": "The parcels here sit inside the animals' territory, not beside it. First, the cover touches the house: palmetto thickets, rail-side brush and back acres nobody mows give everything from armadillos to hogs a hidden route to the foundation. Second, the food is out: trash cans at the road, pet food on the porch, windfall fruit off the backyard citrus, feed in the shed row. Third, the older houses offer ready-made dens \u2014 soffits that have gaped, crawl spaces behind loose skirting, sheds sitting on dirt with the lattice off the ground. An animal that finds food and a dry den on the same parcel has no reason to leave on its own.",
+  "whyLocal": "Which animal you get follows the ground. In the old core, it is raccoons over the bedroom and opossums under the porch, working the trash cans on the short streets. Along the tracks and the brushy parcels, armadillos work the palmetto edge and root the yards at night, and snakes hunt the same brush line by day. Past the core, where the parcels open into pasture and low prairie ground, feral hogs do damage on a different scale, rooting whole wet corners in a night. We read the sign before we set a single trap, because the fix for a hog problem and the fix for a raccoon problem share almost nothing.",
+  "localSection": {
+   "heading": "Out first, sealed second \u2014 in that order",
+   "body": [
+    "The order matters more than the tools. Sealing an attic with a raccoon still in it buys you a worse problem in the wall, so every job here starts with the exit: a one-way door hung over the opening it uses nightly, a few nights of quiet, and a check for young before the opening is closed for good. Dens under sheds and skirting get the same patience \u2014 the animal is encouraged out, the space confirmed empty, and only then does the hardware cloth go in, buried where a digging animal expects the ground to give.",
+    "What we leave behind is the part you can check. Entries closed in metal you can see from the ground, vent covers screwed rather than glued, the trench line along the palmettos packed and level, and a note listing every opening we closed and the two or three we would watch. A week later we walk the whole thing again, because fresh rooting or a new pile of droppings is the animal telling us we missed a door \u2014 and we would rather hear it on that visit than from you at midnight."
+   ]
+  },
+  "pests": [
+   {
+    "name": "Armadillos in the Palmetto Roots",
+    "blurb": "The lawn wreckers of the area, and proud of it. An armadillo roots a side yard in a single night, digging shallow cones for grubs and bedding down in the palmettos by day. Trapping one in a cage rarely works \u2014 they walk past bait like it owes them money \u2014 so the answer is a barrier: mesh trenched along the beds and the fence line they travel, angled so digging in stops being worth it."
+   },
+   {
+    "name": "Raccoons over the Bedroom",
+    "blurb": "Heavy thumps at night, torn insulation, a soffit peeled back at the corner \u2014 a raccoon denning in the attic is the loudest tenant you will ever have. They come in from the oaks and the roofline, raise young over the bedroom in spring, and work the trash cans and pet doors in between. They leave by a one-way door, we check the attic for kits, and the corner gets closed in metal once it is empty."
+   },
+   {
+    "name": "Opossums under the Shed",
+    "blurb": "Quiet ones. An opossum slips under a shed or a deck where the lattice sits off the dirt, eats whatever the yard offers, and leaves a musky smell in the crawl space as its calling card. They are not aggressive and they eat ticks by the thousand, so the job is eviction, not war: out through a one-way exit, then the skirting gets backed with mesh so the den stays empty."
+   },
+   {
+    "name": "Snakes along the Brush Line",
+    "blurb": "Snakes own the palmetto fringe and the woodpile, and most of what lives there is harmless and hunting the rats you also do not want. We identify before we touch anything \u2014 a black racer gets left to its work, while a venomous snake near the pump house or the porch steps gets relocated by hand and the cover that sheltered it gets thinned back from the house."
+   },
+   {
+    "name": "Feral Hogs at the Prairie Edge",
+    "blurb": "Out past the parcels, where the ground falls toward the low prairie, hogs root on a scale no armadillo can match: a whole wet corner turned over in a night, fence lines pushed, feed scattered. One hog is a visitor; a sounder is a landscaping crew. The work is trapping at the property edge and reinforcing the fence where they push through \u2014 yard by yard fixes do not hold against hogs."
+   },
+   {
+    "name": "Birds in the Exhaust Vents",
+    "blurb": "Starlings and sparrows nest in the bathroom and dryer vents of the older homes, packing the vent full of grass until it barely breathes, with lint dammed up behind the nest. We clear the nesting once the young have flown, then fit a proper vent cover the next bird cannot pry \u2014 because a blocked dryer vent is a fire risk wearing a bird problem as a disguise."
+   }
+  ],
+  "process": [
+   {
+    "step": "Start from the sign",
+    "detail": "Every job starts as detective work: the shape of the rooting, the tracks in the soft ground by the gate, droppings on the porch roof, the hour the noise starts over the bedroom. Armadillo sign and hog sign look alike until you measure them. We name the animal in writing, with photos, before any trap or door is discussed \u2014 the whole plan hangs on getting this part right."
+   },
+   {
+    "step": "Out on their own, young checked first",
+    "detail": "Attic animals leave through a one-way door hung on their entry; den animals get the same treatment at the skirting or the shed base. In spring we check for litters before anything moves, because a mother will tear a roof apart to get back to young sealed inside. The exits stay on for several nights of quiet \u2014 no noise, no new sign \u2014 before we call the space empty."
+   },
+   {
+    "step": "Seal it in metal for good",
+    "detail": "Once the space is empty, the entries close properly: metal flashing at the soffit corners, hardware cloth buried in a trench where diggers come in, vent covers bolted to the framing, skirting backed so it cannot be pushed. Foam, screen and good intentions are what the last attempt usually left behind, and they are why the animal came back."
+   },
+   {
+    "step": "Walk it again in a week",
+    "detail": "A return visit is built into the job. We re-walk the fence line and the palmetto edge, check every closed entry for fresh chewing or digging, look for new rooting in the soft ground, and read the yard the way we read it on day one. If something has found a door we missed, it gets closed on that visit \u2014 that is the point of coming back."
+   }
+  ],
+  "processIntro": "Wildlife work here runs sign first, exit second, metal last: read what the animal left behind, let it out on its own, seal the entry properly, then come back in a week to prove it held."
  }
 }
