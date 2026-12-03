@@ -1232,7 +1232,13 @@
         "detail": "Every visit produces a written record: what was found, what was sealed, trap results, and the property-side fixes that matter — a dumpster lid that won't close, a palm row touching the roofline. Managers forward it to owners and boards without translating technician notes."
       }
     ],
-    "processIntro": "In a managed-property city, documentation is half the job — here's how we run it."
+    "processIntro": "In a managed-property city, documentation is half the job — here's how we run it.",
+    "signpost": {
+      "heading": "Looking for bed bug treatment in Lake Buena Vista?",
+      "body": "That's a different service from rodent control. Rodent work is about rats and mice — trapping, removal, and sealing the gaps they use to get in. Bed bugs are treated separately, with their own inspection and treatment plan, because they hide in mattresses, furniture, and baseboards rather than attics and wall voids. If bed bugs are what you're seeing, go straight to the Lake Buena Vista bed bug treatment page so you're reading — and booking — the right service.",
+      "linkText": "Bed Bug Treatment in Lake Buena Vista",
+      "linkHref": "/locations/lake-buena-vista/bed-bug-treatment/"
+    }
   },
   "kissimmee/bed-bug-treatment": {
     "heroLocal": "Kissimmee is not where bed bugs spill over to — it is where they start. The US-192 corridor packs motels, vacation homes, and resorts tighter than anywhere else in Central Florida, and a single themed bunk room in a rental off Poinciana Boulevard can sleep six kids a night, seven nights a week, with a new family's luggage on the floor every turnover. Bugs do not need to find Kissimmee homes. They check in first, then ride home in suitcases, laundry bags, and housekeeping carts.",
