@@ -37,3 +37,33 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  # Tell Bing/Yandex/Seznam (and ChatGPT Search, which reads Bing's index)
+  # about every live URL after each deploy. The key file is
+  # public/8f6f6d2c17454dad91b1ca6b66e80315.txt. A failed ping never fails
+  # the deploy.
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    env:
+      HOST: orlandopestcontrol.top
+      KEY: 8f6f6d2c17454dad91b1ca6b66e80315
+    steps:
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          set -euo pipefail
+          # Pages can take a moment to serve the new build; retry the sitemap.
+          for i in 1 2 3 4 5; do
+            curl -fsS "https://$HOST/sitemap-0.xml" -o sitemap.xml && break
+            sleep 15
+          done
+          grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' > urls.txt
+          echo "https://$HOST/llms.txt" >> urls.txt
+          echo "Submitting $(wc -l < urls.txt) URLs"
+          jq -Rn --arg host "$HOST" --arg key "$KEY" \
+            '{host:$host, key:$key, keyLocation:"https://\($host)/\($key).txt", urlList:[inputs]}' \
+            < urls.txt > payload.json
+          curl -sS -o /dev/null -w 'IndexNow HTTP %{http_code}\n' \
+            -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            --data @payload.json
