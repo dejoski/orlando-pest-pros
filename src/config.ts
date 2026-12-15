@@ -30,7 +30,7 @@ export const SITE_URL = "https://orlandopestcontrol.top";
 // when non-empty. File-based verification: drop the provider's
 // file at the exact path requested by the provider under public/.
 export const GOOGLE_SITE_VERIFICATION = "";
-export const BING_SITE_VERIFICATION = "";
+export const BING_SITE_VERIFICATION = "DCE6636598FD73CF1425C2DB24AE17CD";
 
 // --- Analytics ------------------------------------------------
 // Paste the snippet HTML here; it is injected before </head>.
