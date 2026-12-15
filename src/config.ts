@@ -33,9 +33,10 @@ export const GOOGLE_SITE_VERIFICATION = "";
 export const BING_SITE_VERIFICATION = "";
 
 // --- Analytics ------------------------------------------------
-// Wired from analytics/INTEGRATION.md when that module lands.
 // Paste the snippet HTML here; it is injected before </head>.
-export const ANALYTICS_SNIPPET = "";
+// PostHog (same free project as the sod site; split by $host): pageviews,
+// clicks, session replay, heatmaps. Form inputs are masked in replays.
+export const ANALYTICS_SNIPPET = "<script>\n(function () {\n  try { if (navigator.doNotTrack === '1' || window.doNotTrack === '1') return; } catch (e) {}\n  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split('.');2==o.length&&(t=t[o[0]],e=o[1]);t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement('script')).type='text/javascript',p.crossOrigin='anonymous',p.async=!0,p.src=s.api_host.replace('.i.posthog.com','-assets.i.posthog.com')+'/static/array.js',(r=t.getElementsByTagName('script')[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a='posthog',u.people=u.people||[],u.toString=function(t){var e='posthog';return'posthog'!==a&&(e+='.'+a),t||(e+=' (stub)'),e},u.people.toString=function(){return u.toString(1)+'.people (stub)'},o='init capture register register_once unregister identify reset get_distinct_id get_session_id startSessionRecording stopSessionRecording captureException opt_in_capturing opt_out_capturing'.split(' '),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);\n  posthog.init('phc_fx1H0EZGJW6fmtzcqXYTzqGOPOj0UHpZRdEFMMW9pvQ', {\n    api_host: 'https://us.i.posthog.com',\n    person_profiles: 'identified_only',\n    capture_pageview: true,\n    capture_pageleave: true,\n    autocapture: true,\n    respect_dnt: true,\n    session_recording: { maskAllInputs: true }\n  });\n  posthog.register({ site: 'orlando-pest' });\n})();\n</script>";
 
 export const SERVICE_AREA = "Osceola & Orange Counties";
 export const SERVICE_AREA_LONG = "Osceola and Orange Counties, Florida";
