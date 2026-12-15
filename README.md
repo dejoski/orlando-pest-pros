@@ -17,6 +17,8 @@ The old Vercel/Upstash path (`/api/quote`, `opp:leads`, private dashboard) is re
 
 Browser attribution (`public/track.js`) is local only and makes no network requests; its session first-touch channel is sent with the quote form.
 
+PostHog (`ANALYTICS_SNIPPET` in `src/config.ts`) records pageviews, clicks, session replays and heatmaps in the same free PostHog project as the sod site, tagged `site: orlando-pest`. It honors Do Not Track and masks form inputs.
+
 ## Contact and SEO setup
 
 Optional build-time `PUBLIC_TRACKING_PHONE_NUMBER` must be a real routed US number. Invalid and 555 numbers are disabled; visitors use the quote form instead. No number is required for form lead capture.
