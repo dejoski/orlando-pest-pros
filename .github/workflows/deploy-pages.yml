@@ -37,3 +37,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  indexnow:
+    # Tell Bing (and other IndexNow engines) about the site's pages once the
+    # new build is live. Never fails the deploy.
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ping IndexNow
+        run: |
+          for i in 1 2 3 4 5 6; do
+            python3 scripts/indexnow_ping.py --sitemap-url https://orlandopestcontrol.top/sitemap-index.xml && exit 0
+            echo "retrying in 30s"; sleep 30
+          done
+          exit 1
