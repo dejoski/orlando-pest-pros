@@ -3,8 +3,6 @@ import "../styles/global.css";
 import {
   SITE_NAME,
   SITE_URL,
-  PHONE_DISPLAY,
-  telLink,
   GOOGLE_SITE_VERIFICATION,
   BING_SITE_VERIFICATION,
   ANALYTICS_SNIPPET,
@@ -14,6 +12,7 @@ import Footer from "./Footer.astro";
 import StickyCallBar from "./StickyCallBar.astro";
 
 interface Props {
+  hasQuote?: boolean;
   title: string;
   description: string;
   canonical: string;
@@ -24,6 +23,7 @@ interface Props {
 }
 
 const { title, description, canonical, ogImage, schemaHtml, noindex, preloadImage } = Astro.props;
+const quoteHref = Astro.props.hasQuote ? "#quote" : "/#quote";
 const og = ogImage ?? `${SITE_URL}/og-image.png`;
 ---
 <!doctype html>
@@ -67,12 +67,12 @@ const og = ogImage ?? `${SITE_URL}/og-image.png`;
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-2">
       Skip to content
     </a>
-    <Header />
+    <Header quoteHref={quoteHref} />
     <main id="main">
       <slot />
     </main>
-    <Footer />
-    <StickyCallBar />
+    <Footer quoteHref={quoteHref} />
+    <StickyCallBar quoteHref={quoteHref} />
     <script src="/track.js" defer></script>
     <script>
       // FAQ accordions (progressive enhancement; content is in the HTML for SEO)
@@ -80,7 +80,10 @@ const og = ogImage ?? `${SITE_URL}/og-image.png`;
         const btn = item.querySelector("button");
         btn?.addEventListener("click", () => {
           const open = item.dataset.open === "true";
-          document.querySelectorAll<HTMLElement>(".faq-item").forEach((i) => (i.dataset.open = "false"));
+          item.closest("section")?.querySelectorAll<HTMLElement>(".faq-item").forEach((i) => {
+            i.dataset.open = "false";
+            i.querySelector("button")?.setAttribute("aria-expanded", "false");
+          });
           item.dataset.open = open ? "false" : "true";
           btn.setAttribute("aria-expanded", String(!open));
         });
@@ -88,10 +91,20 @@ const og = ogImage ?? `${SITE_URL}/og-image.png`;
       // Mobile nav
       const navBtn = document.getElementById("nav-toggle");
       const navMenu = document.getElementById("nav-menu");
-      navBtn?.addEventListener("click", () => {
-        const expanded = navBtn.getAttribute("aria-expanded") === "true";
-        navBtn.setAttribute("aria-expanded", String(!expanded));
-        navMenu?.classList.toggle("hidden");
+      function setMenu(open: boolean) {
+        navBtn?.setAttribute("aria-expanded", String(open));
+        navBtn?.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        navMenu?.classList.toggle("hidden", !open);
+      }
+      navBtn?.addEventListener("click", () => setMenu(navBtn.getAttribute("aria-expanded") !== "true"));
+      navMenu?.addEventListener("click", (event) => {
+        if (event.target instanceof Element && event.target.closest("a")) setMenu(false);
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && navBtn?.getAttribute("aria-expanded") === "true") {
+          setMenu(false);
+          navBtn.focus();
+        }
       });
     </script>
   </body>

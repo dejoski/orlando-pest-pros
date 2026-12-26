@@ -22,7 +22,7 @@ const crumbs = [
 ];
 const schemaHtml = jsonLd(faqSchema(g.faqs), breadcrumbSchema(crumbs));
 ---
-<BaseLayout title={g.title} description={g.metaDescription} canonical={canonical} schemaHtml={schemaHtml}>
+<BaseLayout hasQuote title={g.title} description={g.metaDescription} canonical={canonical} schemaHtml={schemaHtml}>
   <section class="bg-cream-50">
     <div class="mx-auto max-w-4xl px-4 pb-12 pt-8 sm:px-6 lg:px-8 lg:pb-16 lg:pt-12">
       <Breadcrumbs crumbs={crumbs} />

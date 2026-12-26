@@ -7,7 +7,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "test": "node tests/analytics.test.mjs && node tests/static-site.test.mjs",
+    "test": "node --test",
     "check:runtime": "node scripts/check-runtime.mjs"
   },
   "dependencies": {

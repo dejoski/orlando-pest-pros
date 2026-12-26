@@ -4,7 +4,7 @@ import FaqAccordion from "../components/FaqAccordion.astro";
 import QuoteForm from "../components/QuoteForm.astro";
 import Reviews from "../components/Reviews.astro";
 import CtaBand from "../components/CtaBand.astro";
-import { SITE_URL, PHONE_DISPLAY, telLink, SERVICE_AREA } from "../config";
+import { SITE_URL, CONTACT_LABEL, HAS_PHONE, telLink, SERVICE_AREA } from "../config";
 import { faqSchema, localBusinessSchema, jsonLd } from "../lib/schema";
 import homeData from "../data/home.json";
 import servicesData from "../data/services.json";
@@ -29,7 +29,7 @@ const seasonKey = month >= 2 && month <= 4 ? "spring" : month >= 5 && month <= 7
 const monthName = now.toLocaleString("en-US", { month: "long" });
 const seasonalItems: string[] = (h as any).seasonal?.[seasonKey] ?? [];
 ---
-<BaseLayout title={h.title} description={h.metaDescription} canonical={canonical} schemaHtml={schemaHtml} preloadImage="/images/hero.jpg">
+<BaseLayout hasQuote title={h.title} description={h.metaDescription} canonical={canonical} schemaHtml={schemaHtml} preloadImage="/images/hero.jpg">
   <!-- HERO -->
   <section aria-labelledby="hero-heading" class="relative isolate overflow-hidden bg-pine-950">
     <div class="absolute inset-0 -z-10" aria-hidden="true">
@@ -73,15 +73,15 @@ const seasonalItems: string[] = (h as any).seasonal?.[seasonKey] ?? [];
         </ul>
         <div class="mt-9 flex flex-col gap-5 sm:flex-row sm:items-center">
           <a
-            href={telLink}
+            href={HAS_PHONE ? telLink : "#quote"}
             class="btn-gold inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-full bg-gold-400 px-8 py-4 text-lg font-extrabold text-pine-950 shadow-xl shadow-black/25 transition hover:bg-gold-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 focus-visible:ring-offset-2 focus-visible:ring-offset-pine-950 motion-reduce:transition-none"
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            {HAS_PHONE && <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-            Call {PHONE_DISPLAY}
+            </svg>}
+            {CONTACT_LABEL}
           </a>
-          <a
+          {HAS_PHONE && <a
             href="#quote"
             class="inline-flex min-h-[52px] items-center gap-2 px-1 py-4 text-lg font-bold text-white underline decoration-gold-400 decoration-2 underline-offset-8 hover:text-gold-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-pine-950 motion-reduce:transition-none"
           >
@@ -89,7 +89,7 @@ const seasonalItems: string[] = (h as any).seasonal?.[seasonKey] ?? [];
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14M12 5l7 7-7 7"/>
             </svg>
-          </a>
+          </a>}
         </div>
         <p class="mt-5 text-sm font-medium tracking-wide text-pine-100/80">
           Serving {SERVICE_AREA} — from Kissimmee to Orlando.
@@ -383,17 +383,17 @@ const seasonalItems: string[] = (h as any).seasonal?.[seasonKey] ?? [];
       </ol>
       <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
         <a
-          href={telLink}
+          href={HAS_PHONE ? telLink : "#quote"}
           class="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full bg-gold-400 px-8 py-3.5 text-base font-extrabold text-pine-950 shadow-lg shadow-black/20 transition hover:bg-gold-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 focus-visible:ring-offset-2 focus-visible:ring-offset-pine-900"
         >
-          Call {PHONE_DISPLAY}
+          {CONTACT_LABEL}
         </a>
-        <a
+        {HAS_PHONE && <a
           href="#quote"
           class="inline-flex min-h-[52px] items-center justify-center rounded-full border border-white/25 px-8 py-3.5 text-base font-bold text-white transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-pine-900"
         >
           Get a Free Quote
-        </a>
+        </a>}
       </div>
     </div>
   </section>
@@ -472,7 +472,7 @@ const seasonalItems: string[] = (h as any).seasonal?.[seasonKey] ?? [];
   </section>
 
   <!-- REVIEWS -->
-  <div id="reviews" class="scroll-mt-24 bg-white py-20 sm:py-24">
+  <div class="scroll-mt-24 bg-white py-20 sm:py-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <Reviews reviews={homeData.reviews} aggregate={homeData.aggregateRating} id="reviews" />
     </div>
