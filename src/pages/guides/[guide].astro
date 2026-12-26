@@ -42,6 +42,11 @@ const schemaHtml = jsonLd(faqSchema(g.faqs), breadcrumbSchema(crumbs));
         <div aria-hidden="true" class="mt-4 h-1 w-16 rounded-full bg-gold-400"></div>
         <div class="mt-6 space-y-4">
           {sec.body.map((p) => <p class="leading-relaxed text-ink-600">{p}</p>)}
+          {sec.sources?.length > 0 && (
+            <ul class="space-y-2 text-sm leading-relaxed text-ink-600" aria-label="Published pricing sources">
+              {sec.sources.map((source) => <li><a href={source.url} class="font-semibold text-pine-800 underline underline-offset-4">{source.label}</a></li>)}
+            </ul>
+          )}
         </div>
       </div>
     </section>

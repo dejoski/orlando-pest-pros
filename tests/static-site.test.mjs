@@ -24,3 +24,24 @@ test('GitHub Pages: CNAME is the apex domain, no Vercel adapter or server routes
   assert.equal(existsSync(new URL('../vercel.json', import.meta.url)), false);
   assert.ok(existsSync(new URL('../.github/workflows/deploy-pages.yml', import.meta.url)));
 });
+
+
+test('WDO guide publishes scoped provider examples and only that section has source links', () => {
+  const guides = JSON.parse(read('src/data/guides.json')).guides;
+  const priced = guides.flatMap(g => g.sections.filter(s => s.sources?.length).map(s => ({ slug: g.slug, ...s })));
+  assert.equal(priced.length, 1);
+  const [section] = priced;
+  assert.equal(section.slug, 'termite-inspection-cost-orlando');
+  assert.deepEqual(section.sources.map(s => s.url), ['https://pestprousa.com/service-price', 'https://2020inspectionsolutions.com/pricing/']);
+  const body = section.body.join(' ');
+  assert.match(body, /December 26, 2026/);
+  assert.match(body, /\$125 to \$200/);
+  assert.match(body, /\$250 for a stand-alone WDO report or \$150 when added/);
+  assert.match(body, /not the total home inspection price/);
+  assert.match(body, /not a surveyed Orlando average/);
+  assert.doesNotMatch(body, /July 2026|median/);
+  const template = read('src/pages/guides/[guide].astro');
+  assert.ok(template.includes('sec.sources?.length > 0'));
+  assert.ok(template.includes('href={source.url}'));
+  assert.ok(template.includes('{source.label}'));
+});
