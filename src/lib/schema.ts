@@ -35,6 +35,32 @@ export function serviceSchema(service: { name: string; description: string; url:
   };
 }
 
+export function articleSchema(opts: {
+  headline: string;
+  description: string;
+  url: string;
+  image: string;
+  datePublished: string;
+  dateModified: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": abs(`${opts.url}#article`),
+    headline: opts.headline,
+    description: opts.description,
+    url: abs(opts.url),
+    mainEntityOfPage: { "@type": "WebPage", "@id": abs(opts.url) },
+    image: abs(opts.image),
+    datePublished: opts.datePublished,
+    dateModified: opts.dateModified,
+    inLanguage: "en-US",
+    author: { "@type": "Organization", "@id": abs("/#business"), name: SITE_NAME, url: SITE_URL },
+    publisher: { "@type": "Organization", "@id": abs("/#business"), name: SITE_NAME, url: SITE_URL },
+    isPartOf: { "@type": "WebSite", name: SITE_NAME, url: SITE_URL },
+  };
+}
+
 export function faqSchema(faqs: Faq[]) {
   return {
     "@context": "https://schema.org",

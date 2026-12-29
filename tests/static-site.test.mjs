@@ -85,3 +85,17 @@ test('404 page has no canonical (it must not point at a URL that 404s)', () => {
   assert.match(layout, /canonical\?: string/);
   assert.match(layout, /\{canonical && <link rel="canonical"/);
 });
+
+test('guides carry Article schema with real publish/modified dates', () => {
+  const guides = JSON.parse(read('src/data/guides.json')).guides;
+  assert.equal(guides.length, 2);
+  for (const g of guides) {
+    assert.match(g.datePublished, /^\d{4}-\d{2}-\d{2}$/, g.slug);
+    assert.match(g.dateModified, /^\d{4}-\d{2}-\d{2}$/, g.slug);
+    assert.ok(g.dateModified >= g.datePublished, g.slug);
+  }
+  const template = read('src/pages/guides/[guide].astro');
+  assert.match(template, /articleSchema\(/);
+  assert.match(template, /ogType="article"/);
+  assert.match(read('src/lib/schema.ts'), /"@type": "Article"/);
+});
