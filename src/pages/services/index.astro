@@ -1,0 +1,119 @@
+---
+import BaseLayout from "../../components/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import QuoteForm from "../../components/QuoteForm.astro";
+import ServiceIcon from "../../components/ServiceIcon.astro";
+import { SITE_URL, SERVICE_AREA } from "../../config";
+import { collectionPageSchema, breadcrumbSchema, jsonLd } from "../../lib/schema";
+import { serviceSrc, serviceSrcSet } from "../../lib/images";
+import servicesData from "../../data/services.json";
+import citiesData from "../../data/cities.json";
+import guidesData from "../../data/guides.json";
+
+// Hub index for /services/: previously this URL 404'd even though every
+// service page lives under it. Links all six service hubs.
+const title = "Pest Control Services in Central Florida | Orlando Pest Pros";
+const description =
+  "Compare six pest control services in Central Florida — general pest, termite, mosquito, rodent, bed bug and wildlife — and request a quote.";
+const canonical = `${SITE_URL}/services/`;
+const crumbs = [
+  { name: "Home", url: "/" },
+  { name: "Services", url: "/services/" },
+];
+const schemaHtml = jsonLd(
+  collectionPageSchema({
+    name: "Pest Control Services in Central Florida",
+    description,
+    url: "/services/",
+    items: servicesData.services.map((s) => ({
+      name: s.name,
+      url: `/services/${s.slug}/`,
+    })),
+  }),
+  breadcrumbSchema(crumbs)
+);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schemaHtml={schemaHtml}>
+  <section class="bg-cream-50 py-14 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <Breadcrumbs crumbs={crumbs} />
+      <p class="mt-8 text-sm font-bold uppercase tracking-[0.14em] text-pine-700">Services</p>
+      <h1 class="mt-3 font-display text-4xl tracking-tight text-ink-900 sm:text-5xl">
+        Pest control services in Central Florida
+      </h1>
+      <div class="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-ink-600">
+        <p>
+          Central Florida has no winter kill-off, so pest problems here split into two kinds:
+          everyday invaders — ants, roaches, spiders — handled by recurring general pest control,
+          and specialty problems that need their own inspection first: termites, bed bugs, rodents,
+          mosquitoes, and wildlife in the attic.
+        </p>
+        <p>
+          Each service below explains the signs to look for, what a provider typically does, and
+          the questions worth asking before you book, across {SERVICE_AREA}. Every service is also
+          broken down by city under{" "}
+          <a href="/locations/" class="font-semibold text-pine-800 underline underline-offset-4">our service areas</a>.
+          This site provides information and quote requests; treatment availability, licensing,
+          and pricing must be confirmed with an independent provider.
+        </p>
+      </div>
+
+      <ul class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {servicesData.services.map((s) => {
+          const guide = guidesData.guides.find((g) => g.service === s.slug);
+          return (
+            <li>
+              <a
+                href={`/services/${s.slug}/`}
+                class="group flex h-full flex-col overflow-hidden rounded-3xl border border-pine-100 bg-white shadow-sm transition hover:-translate-y-1.5 hover:border-pine-200 hover:shadow-xl hover:shadow-pine-900/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2 motion-reduce:transition-none motion-reduce:transform-none"
+              >
+                <span class="relative block aspect-[16/10] overflow-hidden bg-pine-100">
+                  <img
+                    src={serviceSrc(s.slug)}
+                    srcset={serviceSrcSet(s.slug)}
+                    sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
+                    alt={`Illustration of ${s.name.toLowerCase()} treatment in a Central Florida home`}
+                    width="1920"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105 motion-reduce:transition-none motion-reduce:transform-none"
+                  />
+                </span>
+                <span class="flex flex-1 flex-col p-6 sm:p-7">
+                  <span class="flex items-center gap-2.5">
+                    <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-pine-50 text-pine-800" aria-hidden="true">
+                      <ServiceIcon slug={s.slug} />
+                    </span>
+                    <span class="font-display text-xl leading-snug text-ink-900 group-hover:text-pine-800">{s.name}</span>
+                  </span>
+                  <span class="mt-3 line-clamp-3 text-[15px] leading-relaxed text-ink-600">{s.intro[0]}</span>
+                  <span class="mt-4 text-sm font-medium text-ink-600">
+                    Covers: {s.pests.map((p) => p.name).join(", ")}
+                  </span>
+                  <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-gold-700">
+                    Learn more{guide ? " — guide available" : ""} →
+                  </span>
+                </span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+
+      <p class="mt-14 max-w-3xl leading-relaxed text-ink-600">
+        Looking for a service in a specific city? Each of the {citiesData.cities.length} cities in{" "}
+        <a href="/locations/" class="font-semibold text-pine-800 underline underline-offset-4">our service areas</a>{" "}
+        has its own page for every service above, and the{" "}
+        <a href="/guides/" class="font-semibold text-pine-800 underline underline-offset-4">homeowner guides</a>{" "}
+        cover costs and hiring questions in more depth.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-white py-14 lg:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <QuoteForm />
+    </div>
+  </section>
+</BaseLayout>

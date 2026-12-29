@@ -19,7 +19,7 @@ const year = new Date().getFullYear();
       </a>
     </div>
     <nav aria-label="Services">
-      <p class="text-sm font-bold uppercase tracking-[0.14em] text-gold-300">Services</p>
+      <p class="text-sm font-bold uppercase tracking-[0.14em] text-gold-300"><a href="/services/" class="hover:text-white hover:underline hover:underline-offset-4">Services</a></p>
       <ul class="mt-4 space-y-1 text-sm">
         {services.services.map((s) => (
           <li><a href={`/services/${s.slug}/`} class="inline-flex min-h-[40px] items-center text-pine-100 hover:text-white hover:underline hover:underline-offset-4">{s.name}</a></li>
@@ -27,7 +27,7 @@ const year = new Date().getFullYear();
       </ul>
     </nav>
     <nav aria-label="Service areas">
-      <p class="text-sm font-bold uppercase tracking-[0.14em] text-gold-300">Service Areas</p>
+      <p class="text-sm font-bold uppercase tracking-[0.14em] text-gold-300"><a href="/locations/" class="hover:text-white hover:underline hover:underline-offset-4">Service Areas</a></p>
       <ul class="mt-4 space-y-1 text-sm">
         {cities.cities.map((c) => (
           <li><a href={`/locations/${c.slug}/`} class="inline-flex min-h-[40px] items-center text-pine-100 hover:text-white hover:underline hover:underline-offset-4">Pest Control in {c.name}</a></li>
@@ -40,6 +40,8 @@ const year = new Date().getFullYear();
         <li><a href="/#quote" class="inline-flex min-h-[40px] items-center text-pine-100 hover:text-white hover:underline hover:underline-offset-4">Request Information</a></li>
         <li><a href="/#faq" class="inline-flex min-h-[40px] items-center text-pine-100 hover:text-white hover:underline hover:underline-offset-4">FAQ</a></li>
         <li><a href="/#quote" class="inline-flex min-h-[40px] items-center text-pine-100 hover:text-white hover:underline hover:underline-offset-4">Get a Free Quote</a></li>
+        <li><a href="/guides/" class="inline-flex min-h-[40px] items-center text-pine-100 hover:text-white hover:underline hover:underline-offset-4">Homeowner Guides</a></li>
+        <li><a href="/sitemap/" class="inline-flex min-h-[40px] items-center text-pine-100 hover:text-white hover:underline hover:underline-offset-4">Sitemap</a></li>
       </ul>
     </nav>
   </div>

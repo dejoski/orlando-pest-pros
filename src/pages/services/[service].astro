@@ -20,7 +20,7 @@ const { s } = Astro.props;
 const canonical = `${SITE_URL}/services/${s.slug}/`;
 const crumbs = [
   { name: "Home", url: "/" },
-  { name: "Services", url: "/#services" },
+  { name: "Services", url: "/services/" },
   { name: s.name, url: `/services/${s.slug}/` },
 ];
 const others = servicesData.services.filter((x) => x.slug !== s.slug);

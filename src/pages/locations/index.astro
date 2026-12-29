@@ -1,0 +1,102 @@
+---
+import BaseLayout from "../../components/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import QuoteForm from "../../components/QuoteForm.astro";
+import { SITE_URL, SERVICE_AREA } from "../../config";
+import { collectionPageSchema, breadcrumbSchema, jsonLd } from "../../lib/schema";
+import citiesData from "../../data/cities.json";
+import servicesData from "../../data/services.json";
+
+// Hub index for /locations/: previously this URL 404'd even though every
+// city page lives under it. Links all 15 city hubs, grouped by county.
+const title = "Pest Control Service Areas in Central Florida | Orlando Pest Pros";
+const description =
+  "Pest control information and quote requests for 15 Central Florida cities in Osceola and Orange Counties, from Kissimmee and St. Cloud to Orlando.";
+const canonical = `${SITE_URL}/locations/`;
+const crumbs = [
+  { name: "Home", url: "/" },
+  { name: "Service Areas", url: "/locations/" },
+];
+const schemaHtml = jsonLd(
+  collectionPageSchema({
+    name: "Pest Control Service Areas in Central Florida",
+    description,
+    url: "/locations/",
+    items: citiesData.cities.map((c) => ({
+      name: `Pest Control in ${c.name}, FL`,
+      url: `/locations/${c.slug}/`,
+    })),
+  }),
+  breadcrumbSchema(crumbs)
+);
+const counties = ["Osceola County", "Orange County"].map((county) => ({
+  county,
+  cities: citiesData.cities.filter((c) => c.county === county),
+}));
+---
+<BaseLayout title={title} description={description} canonical={canonical} schemaHtml={schemaHtml}>
+  <section class="bg-cream-50 py-14 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <Breadcrumbs crumbs={crumbs} />
+      <p class="mt-8 text-sm font-bold uppercase tracking-[0.14em] text-pine-700">Service areas</p>
+      <h1 class="mt-3 font-display text-4xl tracking-tight text-ink-900 sm:text-5xl">
+        Pest control service areas in Central Florida
+      </h1>
+      <div class="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-ink-600">
+        <p>
+          Orlando Pest Pros covers {citiesData.cities.length} cities across {SERVICE_AREA}. Pest
+          pressure is not the same in each one: lakefront lots around Kissimmee and St. Cloud breed
+          mosquitoes and palmetto bugs, newer subdivisions in Winter Garden and Apopka get ghost
+          ants in fresh sod, and older Orlando and Winter Park homes see more roof rats and
+          subterranean termites.
+        </p>
+        <p>
+          Pick your city below for the local picture — the pests that show up there, the property
+          conditions that invite them, and questions to ask a provider — then compare the{" "}
+          <a href="/services/" class="font-semibold text-pine-800 underline underline-offset-4">six pest control services</a>{" "}
+          available in each area. This site provides information and quote requests; treatment
+          availability, licensing, and pricing must be confirmed with an independent provider.
+        </p>
+      </div>
+
+      {counties.map(({ county, cities }) => (
+        <div class="mt-14">
+          <h2 class="font-display text-2xl tracking-tight text-ink-900 sm:text-3xl">{county}</h2>
+          <div aria-hidden="true" class="mt-4 h-1 w-16 rounded-full bg-gold-400"></div>
+          <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {cities.map((c) => (
+              <li>
+                <a
+                  href={`/locations/${c.slug}/`}
+                  class="group flex h-full flex-col rounded-3xl border border-pine-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-pine-200 hover:shadow-xl hover:shadow-pine-900/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2 motion-reduce:transition-none motion-reduce:transform-none"
+                >
+                  <span class="font-display text-xl text-ink-900 group-hover:text-pine-800">
+                    Pest Control in {c.name}
+                  </span>
+                  <span class="mt-2.5 line-clamp-3 text-[15px] leading-relaxed text-ink-600">{c.intro[0]}</span>
+                  <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-gold-700">
+                    {servicesData.services.length} services in {c.name} →
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+
+      <p class="mt-14 max-w-3xl leading-relaxed text-ink-600">
+        Not sure which service fits your problem? Start with the{" "}
+        <a href="/services/" class="font-semibold text-pine-800 underline underline-offset-4">services overview</a>{" "}
+        or read a{" "}
+        <a href="/guides/" class="font-semibold text-pine-800 underline underline-offset-4">homeowner guide</a>{" "}
+        before you request a quote.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-white py-14 lg:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <QuoteForm />
+    </div>
+  </section>
+</BaseLayout>

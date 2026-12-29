@@ -62,3 +62,17 @@ test('images ship as responsive WebP variants; no JPEGs or unreferenced crew pho
     assert.ok(existsSync(new URL('../' + kept, import.meta.url)), kept);
   }
 });
+
+test('hub index pages exist for /locations/, /services/ and /guides/ with CollectionPage schema', () => {
+  for (const hub of ['locations', 'services', 'guides']) {
+    const src = read(`src/pages/${hub}/index.astro`);
+    assert.match(src, /collectionPageSchema/, hub);
+    assert.match(src, /breadcrumbSchema/, hub);
+    assert.ok(src.includes(`canonical = \`\${SITE_URL}/${hub}/\``), hub);
+    assert.doesNotMatch(src, /noindex/, hub);
+  }
+  // Child breadcrumbs point at the hubs, not homepage anchors or the sitemap.
+  assert.match(read('src/pages/locations/[city].astro'), /url: "\/locations\/"/);
+  assert.match(read('src/pages/services/[service].astro'), /url: "\/services\/"/);
+  assert.match(read('src/pages/guides/[guide].astro'), /url: "\/guides\/"/);
+});

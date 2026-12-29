@@ -33,7 +33,7 @@ const answerBlock = hubOv?.answerBlock ?? null;
 const canonical = `${SITE_URL}/locations/${c.slug}/`;
 const crumbs = [
   { name: "Home", url: "/" },
-  { name: "Service Areas", url: "/#areas" },
+  { name: "Service Areas", url: "/locations/" },
   { name: c.name, url: `/locations/${c.slug}/` },
 ];
 const schemaHtml = jsonLd(

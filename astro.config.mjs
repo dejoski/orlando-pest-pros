@@ -24,6 +24,7 @@ export default defineConfig({
         const LAUNCH_SERVICES = ["termite-control", "mosquito-control", "wildlife-removal"];
         let priority = 0.5;
         if (path === "/") priority = 1.0;
+        else if (["/locations/", "/services/", "/guides/"].includes(path)) priority = 0.8;
         else if (/^\/locations\/[^/]+\/$/.test(path)) {
           const city = path.split("/")[2];
           priority = LAUNCH_CITIES.includes(city) ? 0.9 : 0.7;
