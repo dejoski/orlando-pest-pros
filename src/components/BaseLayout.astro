@@ -20,6 +20,7 @@ interface Props {
   // URL that itself 404s.
   canonical?: string;
   ogImage?: string;
+  ogType?: string;
   schemaHtml?: string;
   noindex?: boolean;
   preloadImage?: string;
@@ -27,7 +28,7 @@ interface Props {
   preloadImageSizes?: string;
 }
 
-const { title, description, canonical, ogImage, schemaHtml, noindex, preloadImage, preloadImageSrcSet, preloadImageSizes } = Astro.props;
+const { title, description, canonical, ogImage, ogType, schemaHtml, noindex, preloadImage, preloadImageSrcSet, preloadImageSizes } = Astro.props;
 const og = ogImage ?? `${SITE_URL}/og-image.png`;
 ---
 <!doctype html>
@@ -45,7 +46,7 @@ const og = ogImage ?? `${SITE_URL}/og-image.png`;
     {BING_SITE_VERIFICATION && (
       <meta name="msvalidate.01" content={BING_SITE_VERIFICATION} />
     )}
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType ?? "website"} />
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
