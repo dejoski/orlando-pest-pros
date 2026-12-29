@@ -1,11 +1,10 @@
 ---
 import BaseLayout from "../components/BaseLayout.astro";
-import { SITE_URL, PHONE_DISPLAY, telLink } from "../config";
+import { PHONE_DISPLAY, telLink } from "../config";
 ---
 <BaseLayout
   title="Page Not Found | Orlando Pest Pros"
   description="The page you're looking for doesn't exist. Find pest control services across Osceola & Orange Counties."
-  canonical={`${SITE_URL}/404/`}
   noindex={true}
 >
   <div class="mx-auto max-w-3xl px-4 sm:px-6 py-20 sm:py-28 text-center">
@@ -23,6 +22,9 @@ import { SITE_URL, PHONE_DISPLAY, telLink } from "../config";
         <li><a href="/services/termite-control/" class="hover:underline">Termite Control</a></li>
         <li><a href="/locations/orlando/" class="hover:underline">Pest Control in Orlando</a></li>
         <li><a href="/locations/kissimmee/" class="hover:underline">Pest Control in Kissimmee</a></li>
+        <li><a href="/services/" class="hover:underline">All Services</a></li>
+        <li><a href="/locations/" class="hover:underline">All Service Areas</a></li>
+        <li><a href="/guides/" class="hover:underline">Guides</a></li>
         <li><a href="/#quote" class="hover:underline">Free Quote</a></li>
       </ul>
     </nav>
