@@ -7,6 +7,7 @@ import CtaBand from "../../../components/CtaBand.astro";
 import ServiceIcon from "../../../components/ServiceIcon.astro";
 import { SITE_URL, CONTACT_LABEL, telLink } from "../../../config";
 import { serviceSchema, faqSchema, breadcrumbSchema, localBusinessSchema, jsonLd } from "../../../lib/schema";
+import { serviceSrc, serviceSrcSet } from "../../../lib/images";
 import citiesData from "../../../data/cities.json";
 import servicesData from "../../../data/services.json";
 import keywordsData from "../../../data/keywords.json";
@@ -61,9 +62,9 @@ const schemaHtml = jsonLd(
   breadcrumbSchema(crumbs)
 );
 ---
-<BaseLayout title={title} description={metaDescription} canonical={canonical} schemaHtml={schemaHtml} preloadImage={`/images/service-${s.slug}.jpg`}>
+<BaseLayout title={title} description={metaDescription} canonical={canonical} schemaHtml={schemaHtml} preloadImage={serviceSrc(s.slug)} preloadImageSrcSet={serviceSrcSet(s.slug)} preloadImageSizes="100vw">
   <section class="relative overflow-hidden bg-pine-950">
-    <img src={`/images/service-${s.slug}.jpg`} alt={`Illustration of ${s.name.toLowerCase()} treatment in ${c.name}`} width="1920" height="1280" fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover" />
+    <img src={serviceSrc(s.slug)} srcset={serviceSrcSet(s.slug)} sizes="100vw" alt={`Illustration of ${s.name.toLowerCase()} treatment in ${c.name}`} width="1920" height="1280" fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover" />
     <div aria-hidden="true" class="absolute inset-0 bg-pine-950/75"></div>
     <div class="relative mx-auto flex min-h-[480px] w-full max-w-7xl items-center px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
       <div class="max-w-3xl">

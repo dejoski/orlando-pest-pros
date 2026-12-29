@@ -21,9 +21,11 @@ interface Props {
   schemaHtml?: string;
   noindex?: boolean;
   preloadImage?: string;
+  preloadImageSrcSet?: string;
+  preloadImageSizes?: string;
 }
 
-const { title, description, canonical, ogImage, schemaHtml, noindex, preloadImage } = Astro.props;
+const { title, description, canonical, ogImage, schemaHtml, noindex, preloadImage, preloadImageSrcSet, preloadImageSizes } = Astro.props;
 const og = ogImage ?? `${SITE_URL}/og-image.png`;
 ---
 <!doctype html>
@@ -59,7 +61,7 @@ const og = ogImage ?? `${SITE_URL}/og-image.png`;
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap"
     />
-    {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} imagesrcset={preloadImageSrcSet} imagesizes={preloadImageSizes} fetchpriority="high" />}
     {schemaHtml && <Fragment set:html={schemaHtml} />}
     {ANALYTICS_SNIPPET && <Fragment set:html={ANALYTICS_SNIPPET} />}
   </head>
