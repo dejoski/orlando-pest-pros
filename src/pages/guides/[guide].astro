@@ -17,7 +17,7 @@ const canonical = `${SITE_URL}/guides/${g.slug}/`;
 const svc = servicesData.services.find((s) => s.slug === g.service);
 const crumbs = [
   { name: "Home", url: "/" },
-  { name: "Guides", url: "/sitemap/" },
+  { name: "Guides", url: "/guides/" },
   { name: g.h1, url: `/guides/${g.slug}/` },
 ];
 const schemaHtml = jsonLd(faqSchema(g.faqs), breadcrumbSchema(crumbs));
