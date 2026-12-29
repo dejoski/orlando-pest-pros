@@ -76,3 +76,12 @@ test('hub index pages exist for /locations/, /services/ and /guides/ with Collec
   assert.match(read('src/pages/services/[service].astro'), /url: "\/services\/"/);
   assert.match(read('src/pages/guides/[guide].astro'), /url: "\/guides\/"/);
 });
+
+test('404 page has no canonical (it must not point at a URL that 404s)', () => {
+  const src = read('src/pages/404.astro');
+  assert.doesNotMatch(src, /canonical/);
+  assert.match(src, /noindex=\{true\}/);
+  const layout = read('src/components/BaseLayout.astro');
+  assert.match(layout, /canonical\?: string/);
+  assert.match(layout, /\{canonical && <link rel="canonical"/);
+});
