@@ -9,6 +9,7 @@ import CityPressure from "../../components/CityPressure.astro";
 import CityNeighborhoods from "../../components/CityNeighborhoods.astro";
 import { SITE_URL, CONTACT_LABEL, telLink } from "../../config";
 import { faqSchema, breadcrumbSchema, localBusinessSchema, jsonLd } from "../../lib/schema";
+import { heroSrc, heroSrcSet, serviceSrc, serviceSrcSet } from "../../lib/images";
 import citiesData from "../../data/cities.json";
 import servicesData from "../../data/services.json";
 import pageOverrides from "../../data/page-overrides.json";
@@ -48,9 +49,9 @@ const sectionEyebrows = ["Why it matters here", "Good to know", "Pest prevention
 
 
 ---
-<BaseLayout title={title} description={metaDescription} canonical={canonical} schemaHtml={schemaHtml} preloadImage="/images/hero.jpg">
+<BaseLayout title={title} description={metaDescription} canonical={canonical} schemaHtml={schemaHtml} preloadImage={heroSrc} preloadImageSrcSet={heroSrcSet} preloadImageSizes="100vw">
   <section class="relative overflow-hidden bg-pine-950">
-    <img src="/images/hero.jpg" alt={`Illustration of homes in ${c.name}, Florida`} width="2048" height="1152" fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover" />
+    <img src={heroSrc} srcset={heroSrcSet} sizes="100vw" alt={`Illustration of homes in ${c.name}, Florida`} width="2048" height="1152" fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover" />
     <div aria-hidden="true" class="absolute inset-0 bg-pine-950/75"></div>
     <div class="relative mx-auto flex min-h-[480px] w-full max-w-7xl items-center px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
       <div class="max-w-3xl">
@@ -141,7 +142,7 @@ const sectionEyebrows = ["Why it matters here", "Good to know", "Pest prevention
         {servicesData.services.map((s) => (
           <a href={`/locations/${c.slug}/${s.slug}/`} class="group overflow-hidden rounded-3xl border border-white/10 bg-white transition hover:shadow-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2 focus-visible:ring-offset-pine-950 motion-reduce:transition-none">
             <span class="block overflow-hidden">
-              <img src={`/images/service-${s.slug}.jpg`} alt={`${s.name} in ${c.name} — Orlando Pest Pros`} loading="lazy" decoding="async" width="1920" height="1280" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:transform-none" />
+              <img src={serviceSrc(s.slug)} srcset={serviceSrcSet(s.slug)} sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw" alt={`${s.name} in ${c.name} — Orlando Pest Pros`} loading="lazy" decoding="async" width="1920" height="1280" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:transform-none" />
             </span>
             <span class="block p-6">
               <span class="flex items-center gap-2.5">

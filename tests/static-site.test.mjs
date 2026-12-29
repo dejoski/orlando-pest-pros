@@ -45,3 +45,20 @@ test('WDO guide publishes scoped provider examples and only that section has sou
   assert.ok(template.includes('href={source.url}'));
   assert.ok(template.includes('{source.label}'));
 });
+
+test('images ship as responsive WebP variants; no JPEGs or unreferenced crew photos in public/', () => {
+  const images = read('src/lib/images.ts');
+  assert.match(images, /\.webp/);
+  assert.doesNotMatch(images, /\.jpg/);
+  for (const page of ['src/pages/index.astro', 'src/pages/locations/[city].astro', 'src/pages/services/[service].astro', 'src/pages/locations/[city]/[service].astro']) {
+    const src = read(page);
+    assert.doesNotMatch(src, /\.jpg/, page);
+    assert.match(src, /srcset=/, page);
+  }
+  for (const gone of ['public/images/hero.jpg', 'public/images/crew-1.jpg', 'public/images/crew-2.jpg', 'public/images/crew-3.jpg']) {
+    assert.equal(existsSync(new URL('../' + gone, import.meta.url)), false, gone);
+  }
+  for (const kept of ['public/images/hero-640.webp', 'public/images/hero-1600.webp', 'public/images/service-termite-control-960.webp', 'public/images/technician-trust-768.webp']) {
+    assert.ok(existsSync(new URL('../' + kept, import.meta.url)), kept);
+  }
+});

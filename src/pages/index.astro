@@ -6,6 +6,7 @@ import Reviews from "../components/Reviews.astro";
 import CtaBand from "../components/CtaBand.astro";
 import { SITE_URL, PHONE_DISPLAY, telLink, SERVICE_AREA } from "../config";
 import { faqSchema, localBusinessSchema, jsonLd } from "../lib/schema";
+import { heroSrc, heroSrcSet, serviceSrc, serviceSrcSet, technicianSrc, technicianSrcSet } from "../lib/images";
 import homeData from "../data/home.json";
 import servicesData from "../data/services.json";
 import citiesData from "../data/cities.json";
@@ -29,12 +30,14 @@ const seasonKey = month >= 2 && month <= 4 ? "spring" : month >= 5 && month <= 7
 const monthName = now.toLocaleString("en-US", { month: "long" });
 const seasonalItems: string[] = (h as any).seasonal?.[seasonKey] ?? [];
 ---
-<BaseLayout title={h.title} description={h.metaDescription} canonical={canonical} schemaHtml={schemaHtml} preloadImage="/images/hero.jpg">
+<BaseLayout title={h.title} description={h.metaDescription} canonical={canonical} schemaHtml={schemaHtml} preloadImage={heroSrc} preloadImageSrcSet={heroSrcSet} preloadImageSizes="100vw">
   <!-- HERO -->
   <section aria-labelledby="hero-heading" class="relative isolate overflow-hidden bg-pine-950">
     <div class="absolute inset-0 -z-10" aria-hidden="true">
       <img
-        src="/images/hero.jpg"
+        src={heroSrc}
+        srcset={heroSrcSet}
+        sizes="100vw"
         width="2048"
         height="1152"
         fetchpriority="high"
@@ -148,7 +151,9 @@ const seasonalItems: string[] = (h as any).seasonal?.[seasonKey] ?? [];
           >
             <div class={"relative overflow-hidden bg-pine-100 " + (featured ? "aspect-[16/10] sm:aspect-auto sm:h-full sm:min-h-[320px]" : "aspect-[16/10]")}>
               <img
-                src={`/images/service-${s.slug}.jpg`}
+                src={serviceSrc(s.slug)}
+                srcset={serviceSrcSet(s.slug)}
+                sizes="(min-width: 1024px) 640px, (min-width: 640px) 50vw, 100vw"
                 alt={`Illustration of ${s.name.toLowerCase()} treatment in a Central Florida home`}
                 width="1920"
                 height="1280"
@@ -309,7 +314,9 @@ const seasonalItems: string[] = (h as any).seasonal?.[seasonKey] ?? [];
       <div class="lg:sticky lg:top-28">
         <div class="relative overflow-hidden rounded-[2rem] border border-pine-100 shadow-2xl shadow-pine-900/20">
           <img
-            src="/images/technician-trust.jpg"
+            src={technicianSrc}
+            srcset={technicianSrcSet}
+            sizes="(min-width: 1024px) 560px, 100vw"
             alt="Illustration of a pest control professional outside a Florida home"
             width="1280"
             height="1920"
