@@ -2654,6 +2654,28 @@
   "ocoee/bed-bug-treatment": {
     "heroLocal": "Start with a flashlight: check mattress seams and tags, the bed-frame joints, and behind the headboard. Look for live bugs, shed skins, rusty smears, or clusters of tiny dark spots. Bites alone can’t tell you whether you have bed bugs.",
     "heroService": "If you find a suspect bug, photograph it or save it in a sealed container for identification. In an Ocoee townhome or rental, notify the property manager so they can check whether nearby units need inspection. Orlando Pest Pros is a referral site, not the exterminator. A provider can confirm what they found and quote the work.",
+    "faqs": [
+          {
+                "q": "How do I know if I have bed bugs or something else?",
+                "a": "Check for clustered welts, rusty smears and black fecal spots on sheets, shed skins in mattress seams, and live bugs behind headboards. Carpet beetles and baby German roaches fool folks often, so get an ID before you spray or toss furniture."
+          },
+          {
+                "q": "Do I have to throw away my mattress and couch?",
+                "a": "Usually you can keep it. Ask a provider to assess the property and confirm the appropriate options, costs and service terms."
+          },
+          {
+                "q": "Is heat treatment better than sprays?",
+                "a": "Heat kills all stages in one visit, even eggs in seams, but you can't use it around some electronics and heat-sensitive items. Conventional work costs less and leaves residual control, though it needs prep and a follow-up."
+          },
+          {
+                "q": "How much does bed bug treatment cost in Ocoee?",
+                "a": "There is no honest flat price without an inspection. The quote moves with the rooms and furniture included, heat versus conventional treatment, whether adjoining units need inspection, and whether a recheck or monitoring visit is included. Get each of those as a written line item so two bids cover the same work before you compare totals."
+          },
+          {
+                "q": "Do adjoining units need inspection for bed bugs in an Ocoee rental or townhome?",
+                "a": "Ask for it. Bed bugs move through shared walls and along utility runs, so treating one unit while a neighboring unit stays infested can bring them back. Notify the property manager, and have the provider state in writing whether adjacent units were inspected and what happens if live bugs show up at the recheck."
+          }
+    ],
     "localSection": {
       "heading": "What to check before you pay for treatment in Ocoee",
       "body": [

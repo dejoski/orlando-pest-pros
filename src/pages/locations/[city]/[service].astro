@@ -42,7 +42,9 @@ const crumbs = [
   { name: c.name, url: `/locations/${c.slug}/` },
   { name: s.name, url: `/locations/${c.slug}/${s.slug}/` },
 ];
-const faqs = [...s.faqs.slice(0, 3), ...c.faqs.slice(0, 2)];
+// Per-page FAQ override (ov.faqs) replaces the service+city mix when the
+// city FAQs are off-topic for the service (e.g. Ocoee bed-bug page).
+const faqs = ov?.faqs ?? [...s.faqs.slice(0, 3), ...c.faqs.slice(0, 2)];
 const sameCounty = citiesData.cities.filter((x) => x.slug !== c.slug && x.county === c.county);
 const otherCounty = citiesData.cities.filter((x) => x.slug !== c.slug && x.county !== c.county);
 const nearbyCities = [...sameCounty, ...otherCounty].slice(0, 8);
